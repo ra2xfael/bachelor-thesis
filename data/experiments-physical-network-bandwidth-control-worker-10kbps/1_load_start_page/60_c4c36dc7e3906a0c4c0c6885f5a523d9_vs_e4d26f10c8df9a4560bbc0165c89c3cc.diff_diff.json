@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "a35f479265623739",
+      "spanB": "53224357576bea85",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 3.288,
+      "durationB": 13.073,
+      "delta": 9.785,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "b6a0a8915cfa50c1",
+      "spanB": "5b4b5409aa76a134",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 3.063,
+      "durationB": 12.866,
+      "delta": 9.802999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "d4348318ba31b498",
+      "spanB": "ba7f59f46e0296ca",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 2.014,
+      "durationB": 12.309,
+      "delta": 10.295,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "8a16d8eff6602416",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "a1f8ee841a8de888",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "1cb245c0ff4aa931",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "18ca3947e5d98fcf",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "fb8cac49aabc9092",
+      "spanB": "01428dab63330790",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 7.881,
+      "durationB": 11.389,
+      "delta": 3.507999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "ce3b84db6ce4816f",
+      "spanB": "cd7d624119521f34",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.278,
+      "durationB": 11.564,
+      "delta": 3.2859999999999996,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "cart|POST /oteldemo.CartService/GetCart|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart/cart:POST /oteldemo.CartService/GetCart",
+      "spanA": "9cfb6670706ed882",
+      "spanB": "2efcc5054404118c",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart",
+      "durationA": 0.648,
+      "durationB": 5.01,
+      "delta": 4.362,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/cart|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart",
+      "spanA": "ce96a841072244b5",
+      "spanB": "90a026bb4f746fef",
+      "service": "frontend",
+      "name": "GET /api/cart",
+      "durationA": 4.392,
+      "durationB": 10.294,
+      "delta": 5.902,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/cart|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart",
+      "spanA": "18d519a27cd97ec6",
+      "spanB": "edf3d8645ca565fc",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart",
+      "durationA": 3.513,
+      "durationB": 9.217,
+      "delta": 5.704000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "7d040f80936e6614",
+      "spanB": "e5244d6c2812af30",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 4.816,
+      "durationB": 10.86,
+      "delta": 6.044,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.CartService/GetCart|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart",
+      "spanA": "5601d864a81a1f05",
+      "spanB": "1588fd49f745317c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart",
+      "durationA": 3.081,
+      "durationB": 8.633,
+      "delta": 5.552,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "cart|HGET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart/cart:POST /oteldemo.CartService/GetCart/cart:HGET",
+      "spanA": "234b85f5e1c9c4cc",
+      "spanB": "f6bc68bba3776655",
+      "service": "cart",
+      "name": "HGET",
+      "durationA": 0.418,
+      "durationB": 0.419,
+      "delta": 0.0010000000000000009,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 8,
+    "spans_in_b": 8,
+    "total_matches": 8,
+    "exact_matches": 8,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

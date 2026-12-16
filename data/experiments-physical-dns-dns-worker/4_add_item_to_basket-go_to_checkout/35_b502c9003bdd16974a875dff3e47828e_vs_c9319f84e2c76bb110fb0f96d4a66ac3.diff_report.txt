@@ -1,0 +1,35 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 35.29%
+========================
+Spans A: 14 | Spans B: 3
+Total Matches: 3 (Exact: 0, Soft/Fuzzy: 3)
+Missing in B: 11 | Extra in B: 0
+----------------------------------------
+
+[!] SOFT MATCHES (3)
+(Spans found but with different structure/parents)
+  - frontend-proxy ingress (Delta: -11.07ms)
+  - frontend-proxy router frontend egress (Delta: -11.01ms)
+  - frontend GET (Delta: -10.74ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy ingress (Soft)
+    A: 15.071ms -> B: 3.996ms (Diff: -11.07ms)
+  - frontend-proxy router frontend egress (Soft)
+    A: 14.784ms -> B: 3.777ms (Diff: -11.01ms)
+  - frontend GET (Soft)
+    A: 13.915ms -> B: 3.172ms (Diff: -10.74ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - quote calculate-quote
+  - quote {closure}
+  - quote POST /getquote
+  - frontend-web HTTP GET
+  - shipping POST
+  - shipping oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/shipping
+  - frontend GET /api/shipping

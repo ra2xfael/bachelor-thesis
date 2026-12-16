@@ -1,0 +1,26 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 40.0%
+========================
+Spans A: 13 | Spans B: 27
+Total Matches: 8 (Exact: 4, Soft/Fuzzy: 4)
+Missing in B: 5 | Extra in B: 19
+----------------------------------------
+
+[!] SOFT MATCHES (4)
+(Spans found but with different structure/parents)
+  - currency Currency/Convert (Delta: 3.07ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: -1.06ms)
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct (Delta: -1.80ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert (Delta: 3.02ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-web HTTP GET 
+    A: 50.0ms -> B: 77.0ms (Diff: 27.00ms)
+
+[-] MISSING IN TRACE B
+  - cart POST /oteldemo.CartService/GetCart
+  - frontend grpc.oteldemo.CartService/GetCart
+  - frontend executing api route (pages) /api/cart
+  - frontend GET /api/cart
+  - cart HGET

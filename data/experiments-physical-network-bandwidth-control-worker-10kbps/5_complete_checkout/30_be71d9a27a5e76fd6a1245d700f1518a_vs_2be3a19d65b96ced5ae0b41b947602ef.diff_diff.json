@@ -1,0 +1,88 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "c2a96636d4f531dc",
+      "spanB": "3fbc2fa1db533d37",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.144,
+      "durationB": 6.004,
+      "delta": -2.1400000000000006,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "dfcc20475ac6ca76",
+      "spanB": "00ef7da488f7b83d",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 277.0,
+      "durationB": 13.0,
+      "delta": -264.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "c8e346d8c721a800",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "6344407867095ac5",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "1dc11fc234d05d64",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "bcf5bc94026f568b",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "0d8df6d0fb2db3a7",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "40dde7b1252e2266",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "cec4290d56a0fba1",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "9948fa07cbfd8a17",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "bd6b4103d5d8fe75",
+      "service": "cart",
+      "name": "HGET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 9,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 7,
+    "similarity_score_percent": 30.77,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "64ebe0a14e640812",
+      "spanB": "4dcf5c225e4f709b",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 5.475,
+      "durationB": 4.918,
+      "delta": -0.5569999999999995,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "30a5162eccb1cba6",
+      "spanB": "91e11e4457443d4c",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 5.708,
+      "durationB": 5.19,
+      "delta": -0.5179999999999998,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "03b0bebf63963030",
+      "spanB": "b28a2535445b6f1d",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 4.846,
+      "durationB": 0.744,
+      "delta": -4.102,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "9fbbe5d8b5fa0906",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "20a74d52df80370a",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "76dd79467f92d8c0",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "052384cad4b28964",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "d8fc9412c0236f98",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "6ad22ae4331ebb33",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    }
+  ],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 3,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 6,
+    "extra_in_b": 0,
+    "similarity_score_percent": 50.0,
+    "duration_threshold_ms": 10.0
+  }
+}

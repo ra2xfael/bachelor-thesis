@@ -1,0 +1,108 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "d340f015ab2dd8a6",
+      "spanB": "bd36bab14057e3db",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 164.0,
+      "durationB": 29.0,
+      "delta": -135.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "50347f04ca411cbe",
+      "spanB": "10989a4599b0e42d",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 5.141,
+      "durationB": 12.725,
+      "delta": 7.584,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "435901dcfe663de8",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "1659e5a4ad21eefb",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "39b5b3df512ac282",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "62bca8e0c3c38146",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "4ce7143135251307",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "fcae1026f66981f5",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "5ad8f3f626596ece",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "47daea99d8475e5c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "70fc51538f84169c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "68610243b150693b",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "fc9d52146594e1ba",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "baa60c47b1faa2dd",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "9ea2c55ad7b8fe92",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 13,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 11,
+    "similarity_score_percent": 23.53,
+    "duration_threshold_ms": 10.0
+  }
+}

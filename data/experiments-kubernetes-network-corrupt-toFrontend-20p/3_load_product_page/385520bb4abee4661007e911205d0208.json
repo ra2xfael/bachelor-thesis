@@ -1,0 +1,2971 @@
+{
+  "data": [
+    {
+      "traceID": "385520bb4abee4661007e911205d0208",
+      "spans": [
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "33f5e32e84121733",
+          "operationName": "Currency/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "8372f28968d018cd"
+            }
+          ],
+          "startTime": 1765745795017658,
+          "duration": 1043,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "app.currency.conversion.from",
+              "type": "string",
+              "value": "USD"
+            },
+            {
+              "key": "app.currency.conversion.to",
+              "type": "string",
+              "value": "EUR"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745795017666,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Processing currency conversion request"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795017694,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Conversion successful, response sent back"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "a63b5e5ad6d21daf",
+          "operationName": "Currency/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "e487ac0ecc280447"
+            }
+          ],
+          "startTime": 1765745795017810,
+          "duration": 2819,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "app.currency.conversion.from",
+              "type": "string",
+              "value": "USD"
+            },
+            {
+              "key": "app.currency.conversion.to",
+              "type": "string",
+              "value": "EUR"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745795017816,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Processing currency conversion request"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795017825,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Conversion successful, response sent back"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "e7d353965e0f1dcf",
+          "operationName": "Currency/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "471991594e35d4c3"
+            }
+          ],
+          "startTime": 1765745795017684,
+          "duration": 1955,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "app.currency.conversion.from",
+              "type": "string",
+              "value": "USD"
+            },
+            {
+              "key": "app.currency.conversion.to",
+              "type": "string",
+              "value": "EUR"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745795017689,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Processing currency conversion request"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795017704,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Conversion successful, response sent back"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "e7837b70aa55d329",
+          "operationName": "Currency/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "14dd383bf73bb75b"
+            }
+          ],
+          "startTime": 1765745795017779,
+          "duration": 4914,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "app.currency.conversion.from",
+              "type": "string",
+              "value": "USD"
+            },
+            {
+              "key": "app.currency.conversion.to",
+              "type": "string",
+              "value": "EUR"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745795017785,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Processing currency conversion request"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795017795,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Conversion successful, response sent back"
+                }
+              ]
+            }
+          ],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "992d813275d9133f",
+          "operationName": "router frontend egress",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "c0c04dcca084d332"
+            }
+          ],
+          "startTime": 1765745794798678,
+          "duration": 227529,
+          "tags": [
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "upstream_address",
+              "type": "string",
+              "value": "10.96.73.155:8080"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "10.96.73.155:8080"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "c0c04dcca084d332",
+          "operationName": "ingress",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "6880a80ad5a0c0a3"
+            }
+          ],
+          "startTime": 1765745794798433,
+          "duration": 227813,
+          "tags": [
+            {
+              "key": "node_id",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "zone",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "guid:x-request-id",
+              "type": "string",
+              "value": "7c4ed0f8-d3d5-9b62-bbe4-f042855c5c72"
+            },
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:8080/api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "downstream_cluster",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "request_size",
+              "type": "string",
+              "value": "0"
+            },
+            {
+              "key": "response_size",
+              "type": "string",
+              "value": "1331"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of 33.6605ms"
+          ]
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "6880a80ad5a0c0a3",
+          "operationName": "HTTP GET",
+          "references": [],
+          "startTime": 1765745794828000,
+          "duration": 236000,
+          "tags": [
+            {
+              "key": "component",
+              "type": "string",
+              "value": "fetch"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:8080/api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "session.id",
+              "type": "string",
+              "value": "7d9e2a13-f026-4bdc-bb3b-889fed15ff3a"
+            },
+            {
+              "key": "app.synthetic_request",
+              "type": "string",
+              "value": "false"
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "localhost:8080"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "http.response_content_length",
+              "type": "int64",
+              "value": 1331
+            },
+            {
+              "key": "http.response_content_length_uncompressed",
+              "type": "int64",
+              "value": 2648
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794828400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "fetchStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745794828400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "domainLookupStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745794828400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "domainLookupEnd"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745794828400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "connectStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745794828400,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "connectEnd"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745794828900,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "requestStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795061100,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "responseStart"
+                }
+              ]
+            },
+            {
+              "timestamp": 1765745795062800,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "responseEnd"
+                }
+              ]
+            }
+          ],
+          "processID": "p3",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "fb6f5feda4bf9792",
+          "operationName": "/oteldemo.ProductCatalogService/ListProducts",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "436bd473289ef9dc"
+            }
+          ],
+          "startTime": 1765745794807691,
+          "duration": 1759,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "ListProducts"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p4",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "436bd473289ef9dc",
+          "operationName": "get_product_list",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "3c030e9eba2a766a"
+            }
+          ],
+          "startTime": 1765745794807423,
+          "duration": 2169,
+          "tags": [
+            {
+              "key": "app.recommendation.cache_enabled",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "app.products.count",
+              "type": "int64",
+              "value": 10
+            },
+            {
+              "key": "app.filtered_products.count",
+              "type": "int64",
+              "value": 9
+            },
+            {
+              "key": "app.filtered_products.list",
+              "type": "string",
+              "value": "[\"0PUK6V6EV0\",\"LS4PSXUNUM\",\"9SIQT8TOJO\",\"1YMWWN1N4O\",\"66VCHSJNUP\"]"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794807575,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "feature_flag"
+                },
+                {
+                  "key": "feature_flag.key",
+                  "type": "string",
+                  "value": "recommendationCacheFailure"
+                },
+                {
+                  "key": "feature_flag.provider_name",
+                  "type": "string",
+                  "value": "FlagdProvider"
+                },
+                {
+                  "key": "feature_flag.variant",
+                  "type": "string",
+                  "value": "off"
+                }
+              ]
+            }
+          ],
+          "processID": "p5",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "3c030e9eba2a766a",
+          "operationName": "/oteldemo.RecommendationService/ListRecommendations",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "321d524ff334a8d4"
+            }
+          ],
+          "startTime": 1765745794807357,
+          "duration": 2616,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "ListRecommendations"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.RecommendationService"
+            },
+            {
+              "key": "rpc.user_agent",
+              "type": "string",
+              "value": "grpc-node-js/1.12.6"
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "string",
+              "value": "50006"
+            },
+            {
+              "key": "app.products_recommended.count",
+              "type": "int64",
+              "value": 5
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p4",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "321d524ff334a8d4",
+          "operationName": "grpc.oteldemo.RecommendationService/ListRecommendations",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794801000,
+          "duration": 9239,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "ListRecommendations"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.RecommendationService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "recommendation"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "1e055bcfa575b070",
+          "operationName": "grpc.oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794810000,
+          "duration": 3473,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "aef95e39e5f04eca",
+          "operationName": "grpc.oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794811000,
+          "duration": 3675,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "2c5ba0ce61808d50",
+          "operationName": "grpc.oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794811000,
+          "duration": 4163,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "9c3e584e2e04c02e",
+          "operationName": "grpc.oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794811000,
+          "duration": 5050,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "161c687399ef5280",
+          "operationName": "GET /api/recommendations",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "e00c31a0cfd8ae3c"
+            }
+          ],
+          "startTime": 1765745794800000,
+          "duration": 225944,
+          "tags": [
+            {
+              "key": "next.span_name",
+              "type": "string",
+              "value": "GET /api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "next.span_type",
+              "type": "string",
+              "value": "BaseServer.handleRequest"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "next.rsc",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p7",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "bec90462ab1c7318",
+          "operationName": "executing api route (pages) /api/recommendations",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "161c687399ef5280"
+            }
+          ],
+          "startTime": 1765745794801000,
+          "duration": 225003,
+          "tags": [
+            {
+              "key": "next.span_name",
+              "type": "string",
+              "value": "executing api route (pages) /api/recommendations"
+            },
+            {
+              "key": "next.span_type",
+              "type": "string",
+              "value": "Node.runHandler"
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p7",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of -529.715\u00b5s"
+          ]
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "e487ac0ecc280447",
+          "operationName": "grpc.oteldemo.CurrencyService/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794816000,
+          "duration": 207851,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "471991594e35d4c3",
+          "operationName": "grpc.oteldemo.CurrencyService/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794814000,
+          "duration": 209851,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "8372f28968d018cd",
+          "operationName": "grpc.oteldemo.CurrencyService/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794814000,
+          "duration": 206890,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "14dd383bf73bb75b",
+          "operationName": "grpc.oteldemo.CurrencyService/Convert",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "bec90462ab1c7318"
+            }
+          ],
+          "startTime": 1765745794815000,
+          "duration": 210099,
+          "tags": [
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "Convert"
+            },
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.CurrencyService"
+            },
+            {
+              "key": "net.peer.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p6",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "e00c31a0cfd8ae3c",
+          "operationName": "GET",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "992d813275d9133f"
+            }
+          ],
+          "startTime": 1765745794800000,
+          "duration": 226766,
+          "tags": [
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:8080/api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "http.host",
+              "type": "string",
+              "value": "localhost:8080"
+            },
+            {
+              "key": "net.host.name",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/api/recommendations?productIds=OLJCESPC7Z&sessionId=7d9e2a13-f026-4bdc-bb3b-889fed15ff3a&currencyCode=EUR"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "net.transport",
+              "type": "string",
+              "value": "ip_tcp"
+            },
+            {
+              "key": "net.host.ip",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "net.peer.ip",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "net.peer.port",
+              "type": "int64",
+              "value": 50478
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.status_text",
+              "type": "string",
+              "value": "OK"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p8",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of -940.56\u00b5s"
+          ]
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "809c32bb3450d144",
+          "operationName": "oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "1e055bcfa575b070"
+            }
+          ],
+          "startTime": 1765745794812120,
+          "duration": 90,
+          "tags": [
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "app.product.id",
+              "type": "string",
+              "value": "0PUK6V6EV0"
+            },
+            {
+              "key": "app.product.name",
+              "type": "string",
+              "value": "Solar System Color Imager"
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 46472
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794812179,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Product Found - ID: 0PUK6V6EV0, Name: Solar System Color Imager"
+                }
+              ]
+            }
+          ],
+          "processID": "p9",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "002baaca2b3c2ef8",
+          "operationName": "oteldemo.ProductCatalogService/ListProducts",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "fb6f5feda4bf9792"
+            }
+          ],
+          "startTime": 1765745794807442,
+          "duration": 89,
+          "tags": [
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "ListProducts"
+            },
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "app.products.count",
+              "type": "int64",
+              "value": 10
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.1.137"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 55110
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p9",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of 1.083476ms"
+          ]
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "f75b0ef0a426d167",
+          "operationName": "oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "aef95e39e5f04eca"
+            }
+          ],
+          "startTime": 1765745794812164,
+          "duration": 47,
+          "tags": [
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "app.product.id",
+              "type": "string",
+              "value": "9SIQT8TOJO"
+            },
+            {
+              "key": "app.product.name",
+              "type": "string",
+              "value": "Optical Tube Assembly"
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 46472
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794812191,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Product Found - ID: 9SIQT8TOJO, Name: Optical Tube Assembly"
+                }
+              ]
+            }
+          ],
+          "processID": "p9",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "bb8a48426f09a5ee",
+          "operationName": "oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "2c5ba0ce61808d50"
+            }
+          ],
+          "startTime": 1765745794812123,
+          "duration": 353,
+          "tags": [
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "app.product.id",
+              "type": "string",
+              "value": "1YMWWN1N4O"
+            },
+            {
+              "key": "app.product.name",
+              "type": "string",
+              "value": "Eclipsmart Travel Refractor Telescope"
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 46472
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794812232,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Product Found - ID: 1YMWWN1N4O, Name: Eclipsmart Travel Refractor Telescope"
+                }
+              ]
+            }
+          ],
+          "processID": "p9",
+          "warnings": null
+        },
+        {
+          "traceID": "385520bb4abee4661007e911205d0208",
+          "spanID": "394d7a0192e59cee",
+          "operationName": "oteldemo.ProductCatalogService/GetProduct",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "385520bb4abee4661007e911205d0208",
+              "spanID": "9c3e584e2e04c02e"
+            }
+          ],
+          "startTime": 1765745794812150,
+          "duration": 363,
+          "tags": [
+            {
+              "key": "rpc.service",
+              "type": "string",
+              "value": "oteldemo.ProductCatalogService"
+            },
+            {
+              "key": "rpc.method",
+              "type": "string",
+              "value": "GetProduct"
+            },
+            {
+              "key": "rpc.system",
+              "type": "string",
+              "value": "grpc"
+            },
+            {
+              "key": "app.product.id",
+              "type": "string",
+              "value": "LS4PSXUNUM"
+            },
+            {
+              "key": "app.product.name",
+              "type": "string",
+              "value": "Red Flashlight"
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 46472
+            },
+            {
+              "key": "rpc.grpc.status_code",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [
+            {
+              "timestamp": 1765745794812294,
+              "fields": [
+                {
+                  "key": "event",
+                  "type": "string",
+                  "value": "Product Found - ID: LS4PSXUNUM, Name: Red Flashlight"
+                }
+              ]
+            }
+          ],
+          "processID": "p9",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "currency",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.39"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "currency-ffff76577-w8qnz"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "35011aed-b7fc-499e-a258-444318abd69d"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "currency"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "35011aed-b7fc-499e-a258-444318abd69d"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "cpp"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.19.0"
+            }
+          ]
+        },
+        "p2": {
+          "serviceName": "frontend-proxy",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend-proxy"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-proxy-5f66b589bc-tnm2r"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            }
+          ]
+        },
+        "p3": {
+          "serviceName": "frontend-web",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend-proxy"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-proxy-5f66b589bc-tnm2r"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-fetch"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.57.1"
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Web Browser"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "browser"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "webjs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.1"
+            }
+          ]
+        },
+        "p4": {
+          "serviceName": "recommendation",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "recommendation"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.137"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "recommendation-6854b458dc-42plb"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:03Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "385a0f2d-710e-4065-a797-09908d0f91e1"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "opentelemetry.instrumentation.grpc"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.51b0"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "385a0f2d-710e-4065-a797-09908d0f91e1"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.auto.version",
+              "type": "string",
+              "value": "0.51b0"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.0"
+            }
+          ]
+        },
+        "p5": {
+          "serviceName": "recommendation",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "recommendation"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.137"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "recommendation-6854b458dc-42plb"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:03Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "385a0f2d-710e-4065-a797-09908d0f91e1"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "recommendation"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "385a0f2d-710e-4065-a797-09908d0f91e1"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.auto.version",
+              "type": "string",
+              "value": "0.51b0"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.0"
+            }
+          ]
+        },
+        "p6": {
+          "serviceName": "frontend",
+          "tags": [
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "6.12.28-v8-16k+"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-grpc"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.57.1"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"--require\",\"./Instrumentation.js\",\"/app/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "nextjs"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 17
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.14.0"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.1"
+            }
+          ]
+        },
+        "p7": {
+          "serviceName": "frontend",
+          "tags": [
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "6.12.28-v8-16k+"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "next.js"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.0.1"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"--require\",\"./Instrumentation.js\",\"/app/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "nextjs"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 17
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.14.0"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.1"
+            }
+          ]
+        },
+        "p8": {
+          "serviceName": "frontend",
+          "tags": [
+            {
+              "key": "host.arch",
+              "type": "string",
+              "value": "arm64"
+            },
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.133"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-f499f89f6-r4jlz"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "os.version",
+              "type": "string",
+              "value": "6.12.28-v8-16k+"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "@opentelemetry/instrumentation-http"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.57.1"
+            },
+            {
+              "key": "process.command",
+              "type": "string",
+              "value": "/app/server.js"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"/usr/local/bin/node\",\"--require\",\"./Instrumentation.js\",\"/app/server.js\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "node"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/local/bin/node"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "nextjs"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 17
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "Node.js"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "22.14.0"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "fbabb72d-f4b8-44b4-99c1-77e6ed8fbf04"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "nodejs"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.30.1"
+            }
+          ]
+        },
+        "p9": {
+          "serviceName": "product-catalog",
+          "tags": [
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "product-catalog-d8fd568dc-4hm6w"
+            },
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.38"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "product-catalog-d8fd568dc-4hm6w"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "1f86b7ff-1172-413b-974d-2be8c306f8fa"
+            },
+            {
+              "key": "os.description",
+              "type": "string",
+              "value": "Alpine Linux 3.21.3 (Linux product-catalog-d8fd568dc-4hm6w 6.12.47+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.47-1+rpt1~bookworm (2025-09-16) aarch64)"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.60.0"
+            },
+            {
+              "key": "process.command_args",
+              "type": "string",
+              "value": "[\"./product-catalog\"]"
+            },
+            {
+              "key": "process.executable.name",
+              "type": "string",
+              "value": "product-catalog"
+            },
+            {
+              "key": "process.executable.path",
+              "type": "string",
+              "value": "/usr/src/app/product-catalog"
+            },
+            {
+              "key": "process.owner",
+              "type": "string",
+              "value": "root"
+            },
+            {
+              "key": "process.pid",
+              "type": "int64",
+              "value": 1
+            },
+            {
+              "key": "process.runtime.description",
+              "type": "string",
+              "value": "go version go1.22.12 linux/arm64"
+            },
+            {
+              "key": "process.runtime.name",
+              "type": "string",
+              "value": "go"
+            },
+            {
+              "key": "process.runtime.version",
+              "type": "string",
+              "value": "go1.22.12"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "1f86b7ff-1172-413b-974d-2be8c306f8fa"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "go"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.35.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

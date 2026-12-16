@@ -1,0 +1,66 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "2de1a1bac7cd3765",
+      "spanB": "92dd396ea5e1c3cc",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 3.486,
+      "durationB": 10.614,
+      "delta": 7.128,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "3755020383ad0030",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "149f7cb06e57cce2",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "94a0f7a8328a6808",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "761d07080afc6b81",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "4e48a04abc1e8e44",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "18677efc67865aac",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "bb1bb789d0784219",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 6,
+    "total_matches": 1,
+    "exact_matches": 1,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 5,
+    "similarity_score_percent": 22.22,
+    "duration_threshold_ms": 10.0
+  }
+}

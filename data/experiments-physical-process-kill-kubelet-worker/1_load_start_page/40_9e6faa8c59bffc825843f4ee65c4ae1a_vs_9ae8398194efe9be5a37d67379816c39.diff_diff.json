@@ -1,0 +1,100 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "ea59f6bb66d9053a",
+      "spanB": "3e535b11917e0925",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 11.833,
+      "durationB": 9.516,
+      "delta": -2.317,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "e68f8ecbd9a6c4ab",
+      "spanB": "6f0dd952bc44b2f9",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.016,
+      "durationB": 9.627,
+      "delta": -2.3889999999999993,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "b1e226e79ac2bc21",
+      "spanB": "4a26b68e70d8ad0e",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 9.099,
+      "durationB": 6.527,
+      "delta": -2.572,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "fdc058edd0fbe33a",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "a817e9c996b4c336",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "e9259184a5be3dac",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "bed33d002d1d9e0a",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "3df8acf066db766f",
+      "service": "cart",
+      "name": "HGET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "f0bc584b8cc732ea",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "fdf75cdc9c36106b",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "c7e9c7fa5440efc6",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "04f328cabef3024c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 8,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 5,
+    "extra_in_b": 4,
+    "similarity_score_percent": 40.0,
+    "duration_threshold_ms": 10.0
+  }
+}

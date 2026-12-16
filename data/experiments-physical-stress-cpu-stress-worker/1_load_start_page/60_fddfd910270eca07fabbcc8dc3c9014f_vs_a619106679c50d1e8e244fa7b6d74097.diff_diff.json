@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "33d747e1baa252a3",
+      "spanB": "ca76aeb368ab0c3f",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 3.596,
+      "durationB": 16.341,
+      "delta": 12.745000000000001,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "2cf0b387c95aafc7",
+      "spanB": "3948c49e90eaf385",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 3.735,
+      "durationB": 16.774,
+      "delta": 13.039000000000001,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "7a1d1071226f1194",
+      "spanB": "ea50bbb68d5e27ec",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 2.467,
+      "durationB": 11.993,
+      "delta": 9.526,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "870b643add17c268",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "3ccd8e7a924e0e95",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "e5bcd905e42e8719",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "5e734fe1cba8220f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

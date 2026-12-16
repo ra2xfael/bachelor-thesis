@@ -1,0 +1,46 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 43.24%
+========================
+Spans A: 27 | Spans B: 10
+Total Matches: 8 (Exact: 4, Soft/Fuzzy: 4)
+Missing in B: 19 | Extra in B: 2
+----------------------------------------
+
+[!] SOFT MATCHES (4)
+(Spans found but with different structure/parents)
+  - currency Currency/Convert (Delta: -4.33ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 1.69ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert (Delta: -6.56ms)
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct (Delta: -0.38ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress 
+    A: 36.451ms -> B: 17.162ms (Diff: -19.29ms)
+  - frontend-proxy ingress 
+    A: 36.66ms -> B: 17.596ms (Diff: -19.06ms)
+  - frontend-web HTTP GET 
+    A: 66.0ms -> B: 26.0ms (Diff: -40.00ms)
+  - frontend GET 
+    A: 35.972ms -> B: 13.416ms (Diff: -22.56ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - recommendation /oteldemo.ProductCatalogService/ListProducts
+  - recommendation /oteldemo.RecommendationService/ListRecommendations
+  - recommendation get_product_list
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/recommendations
+  - frontend GET /api/recommendations
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct

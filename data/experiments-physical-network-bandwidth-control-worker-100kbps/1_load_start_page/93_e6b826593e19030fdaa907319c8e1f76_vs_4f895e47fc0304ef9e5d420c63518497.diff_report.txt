@@ -1,0 +1,18 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 93.33%
+========================
+Spans A: 7 | Spans B: 8
+Total Matches: 7 (Exact: 0, Soft/Fuzzy: 7)
+Missing in B: 0 | Extra in B: 1
+----------------------------------------
+
+[!] SOFT MATCHES (7)
+(Spans found but with different structure/parents)
+  - currency Currency/GetSupportedCurrencies (Delta: -0.06ms)
+  - frontend-proxy router frontend egress (Delta: 6.53ms)
+  - frontend-proxy ingress (Delta: 6.54ms)
+  - frontend GET /api/currency (Delta: 6.79ms)
+  - frontend executing api route (pages) /api/currency (Delta: 7.27ms)
+  - frontend GET (Delta: 6.86ms)
+  - frontend grpc.oteldemo.CurrencyService/GetSupportedCurrencies (Delta: 7.24ms)

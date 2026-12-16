@@ -1,0 +1,19 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network.delay-to.checkout-100ms
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "checkout"
+  mode: all
+  action: delay
+  duration: "1h"
+  delay:
+    latency: "100ms"
+    correlation: "0"
+    jitter: "0ms"
+  direction: to

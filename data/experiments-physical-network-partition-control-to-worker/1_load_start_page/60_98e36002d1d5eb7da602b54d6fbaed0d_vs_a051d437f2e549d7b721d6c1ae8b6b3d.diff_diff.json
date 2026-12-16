@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "ac5a550249aaa026",
+      "spanB": "b6b059adbf17e928",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 6.653,
+      "durationB": 12.546,
+      "delta": 5.893,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "b8b4cd09dd6419e8",
+      "spanB": "18886f07320dbb06",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 7.095,
+      "durationB": 12.956,
+      "delta": 5.861,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "8e5563edc28f3b9e",
+      "spanB": "ae562b269c54cafa",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 6.054,
+      "durationB": 9.718,
+      "delta": 3.6639999999999997,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "785a0b8574c18203",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "fe546c4e1d902211",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "324ae800eb04408a",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "4bf07950c335652a",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

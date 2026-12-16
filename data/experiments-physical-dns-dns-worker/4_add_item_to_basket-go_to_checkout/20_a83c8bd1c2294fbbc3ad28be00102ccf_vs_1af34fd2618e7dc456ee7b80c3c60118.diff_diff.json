@@ -1,0 +1,123 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP POST/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "ef833dbb7020dce0",
+      "spanB": "6bb69ed0913f7bc8",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 6.589,
+      "durationB": 8.736,
+      "delta": 2.1470000000000002,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP POST/frontend-proxy:ingress",
+      "spanA": "bbfcf957c7897ac5",
+      "spanB": "fbb7d1d5d7e7a27c",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 6.811,
+      "durationB": 8.907,
+      "delta": 2.096,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "43dbd0054a9a3009",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "98a513b34ba56c18",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "8359ab7d336477a7",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "8e2cf6f2841a18e8",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "5ad54aa1392f83cf",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "8926f1cf7e14ae2d",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "bc1a074a9f4d09d8",
+      "service": "frontend",
+      "name": "POST"
+    },
+    {
+      "spanId": "8f2af358e192e7e3",
+      "service": "frontend",
+      "name": "POST /api/cart"
+    },
+    {
+      "spanId": "994061978e3a8f45",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "b22094302ac4f5eb",
+      "service": "cart",
+      "name": "EXPIRE"
+    },
+    {
+      "spanId": "fa500a17ba41b17d",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "e579ad179a7d720b",
+      "service": "cart",
+      "name": "HMSET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "346c5fa792bca55a",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "ec4270790b988923",
+      "service": "frontend",
+      "name": "GET /"
+    },
+    {
+      "spanId": "96d56860929d452d",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "a6a4c536763f1a66",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 14,
+    "spans_in_b": 6,
+    "total_matches": 2,
+    "exact_matches": 0,
+    "fuzzy_matches": 2,
+    "missing_in_b": 12,
+    "extra_in_b": 4,
+    "similarity_score_percent": 20.0,
+    "duration_threshold_ms": 10.0
+  }
+}

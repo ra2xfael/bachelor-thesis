@@ -1,0 +1,18 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 12.9%
+========================
+Spans A: 4 | Spans B: 27
+Total Matches: 2 (Exact: 2, Soft/Fuzzy: 0)
+Missing in B: 2 | Extra in B: 25
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-web HTTP GET 
+    A: 164.0ms -> B: 69.0ms (Diff: -95.00ms)
+  - frontend-proxy ingress 
+    A: 5.141ms -> B: 25.648ms (Diff: 20.51ms)
+
+[-] MISSING IN TRACE B
+  - frontend-proxy router image-provider egress
+  - image-provider image-provider

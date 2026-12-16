@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "71f8c1e0ffe2012f",
+      "spanB": "0ce7d714a5f10a83",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 3.794,
+      "durationB": 10.252,
+      "delta": 6.458,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "252020625e282a4d",
+      "spanB": "11884557793530d4",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 3.596,
+      "durationB": 10.132,
+      "delta": 6.536,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "ebaa414e64a0649b",
+      "spanB": "f11ae5d62418422f",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 1.857,
+      "durationB": 6.88,
+      "delta": 5.023,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "2ef3d99e2421a531",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "d5ca8e01f1e54000",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "bd6fc9329aae61ac",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "708bbaae4296d551",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

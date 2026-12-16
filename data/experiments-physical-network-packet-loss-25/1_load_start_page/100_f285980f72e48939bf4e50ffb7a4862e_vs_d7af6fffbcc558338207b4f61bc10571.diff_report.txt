@@ -1,0 +1,8 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 5 | Spans B: 5
+Total Matches: 5 (Exact: 5, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------

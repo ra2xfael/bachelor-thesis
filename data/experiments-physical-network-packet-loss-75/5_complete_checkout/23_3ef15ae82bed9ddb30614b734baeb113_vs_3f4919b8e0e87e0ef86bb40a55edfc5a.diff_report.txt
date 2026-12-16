@@ -1,0 +1,46 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 23.68%
+========================
+Spans A: 27 | Spans B: 49
+Total Matches: 9 (Exact: 0, Soft/Fuzzy: 9)
+Missing in B: 18 | Extra in B: 40
+----------------------------------------
+
+[!] SOFT MATCHES (9)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: 25.76ms)
+  - currency Currency/Convert (Delta: -2.71ms)
+  - currency Currency/Convert (Delta: -0.99ms)
+  - currency Currency/Convert (Delta: -2.11ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 1.09ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 2.73ms)
+  - frontend-proxy ingress (Delta: 25.56ms)
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct (Delta: 2.17ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert (Delta: -3.74ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 22.756ms -> B: 48.511ms (Diff: 25.76ms)
+  - frontend-proxy ingress (Soft)
+    A: 23.192ms -> B: 48.753ms (Diff: 25.56ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - frontend-web HTTP GET
+  - recommendation get_product_list
+  - recommendation /oteldemo.RecommendationService/ListRecommendations
+  - recommendation /oteldemo.ProductCatalogService/ListProducts
+  - frontend grpc.oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/recommendations
+  - frontend GET /api/recommendations
+  - frontend GET

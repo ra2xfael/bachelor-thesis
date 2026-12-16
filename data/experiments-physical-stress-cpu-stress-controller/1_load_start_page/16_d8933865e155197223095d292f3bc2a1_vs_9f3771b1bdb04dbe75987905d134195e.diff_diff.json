@@ -1,0 +1,81 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "18834d1140cedfa4",
+      "spanB": "966ef6722e367efb",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.588,
+      "durationB": 2.39,
+      "delta": -10.197999999999999,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "33554ee2bd311202",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "79e455b7c038b7ec",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "4891d7e2f1b5daf2",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "edcb63014fbe4673",
+      "service": "frontend",
+      "name": "GET /"
+    },
+    {
+      "spanId": "f6fdb4239bd077c0",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "684890da60d0b87e",
+      "service": "frontend-proxy",
+      "name": "router flagservice egress"
+    },
+    {
+      "spanId": "a87eb3f89996889e",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "d9c29931c16e03e3",
+      "service": "flagd",
+      "name": "resolveAll"
+    },
+    {
+      "spanId": "e1b91ba359d4991a",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveAll"
+    },
+    {
+      "spanId": "a7aca34c5808972e",
+      "service": "flagd",
+      "name": "resolveAll"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 6,
+    "spans_in_b": 6,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 5,
+    "extra_in_b": 5,
+    "similarity_score_percent": 16.67,
+    "duration_threshold_ms": 10.0
+  }
+}

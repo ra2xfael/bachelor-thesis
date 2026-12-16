@@ -1,0 +1,89 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "1305f9e3c8e4f67a",
+      "spanB": "34f0a898d17d2b8f",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 2.078,
+      "durationB": 17.525,
+      "delta": 15.447,
+      "flagged": true
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "10e25f748bdc46e5",
+      "spanB": "dee4ae6034b2f0fc",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 1.895,
+      "durationB": 17.374,
+      "delta": 15.479,
+      "flagged": true
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "0712fd0f5e10d699",
+      "spanB": "2917bc283c147598",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 0.568,
+      "durationB": 13.524,
+      "delta": 12.956,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "9091feafc3a2a2ca",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "6ed986dd66dd1da3",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "16079aa4aef5b145",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "06bd853043cc997e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "d9a6f860bb430d96",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "649e3d1cfa79d8bc",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products/[productId]"
+    },
+    {
+      "spanId": "2a36107ec0b469ad",
+      "service": "frontend",
+      "name": "GET /api/products/{productId}"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 10,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 0,
+    "extra_in_b": 7,
+    "similarity_score_percent": 46.15,
+    "duration_threshold_ms": 10.0
+  }
+}

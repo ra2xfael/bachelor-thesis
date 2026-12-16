@@ -1,0 +1,125 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "c367f2d0f73fa3d2",
+      "spanB": "62507cdc4c68e013",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 8.045,
+      "durationB": 13.406,
+      "delta": 5.361000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "d5be2412e9b4f8aa",
+      "spanB": "2d911dc48b3b151e",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.285,
+      "durationB": 13.582,
+      "delta": 5.297000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "c8708b52027f2866",
+      "spanB": "feacbb06aa51dabe",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 36.0,
+      "durationB": 20.0,
+      "delta": -16.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "cart|POST /oteldemo.CartService/GetCart|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart/cart:POST /oteldemo.CartService/GetCart",
+      "spanA": "f2e447e33cfdd16c",
+      "spanB": "a0d6d034ae4960d6",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart",
+      "durationA": 2.977,
+      "durationB": 5.808,
+      "delta": 2.831,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "cart|HGET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart/cart:POST /oteldemo.CartService/GetCart/cart:HGET",
+      "spanA": "a7c962459d10e53c",
+      "spanB": "496288b34aea71c6",
+      "service": "cart",
+      "name": "HGET",
+      "durationA": 0.312,
+      "durationB": 0.432,
+      "delta": 0.12,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.CartService/GetCart|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart/frontend:grpc.oteldemo.CartService/GetCart",
+      "spanA": "a11a0689d8911dd2",
+      "spanB": "779a1945176e319c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart",
+      "durationA": 4.464,
+      "durationB": 7.35,
+      "delta": 2.8859999999999992,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/cart|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart",
+      "spanA": "ecf749e8823c89a3",
+      "spanB": "c7fc6eb631931acb",
+      "service": "frontend",
+      "name": "GET /api/cart",
+      "durationA": 6.048,
+      "durationB": 9.341,
+      "delta": 3.2929999999999993,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/cart|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/cart/frontend:executing api route (pages) /api/cart",
+      "spanA": "7569d83790f962cf",
+      "spanB": "7bc73b1baebd4bc9",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart",
+      "durationA": 5.008,
+      "durationB": 8.332,
+      "delta": 3.3240000000000007,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "a7835182bf0a3d9f",
+      "spanB": "0f04781593e4fb7e",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 6.531,
+      "durationB": 9.784,
+      "delta": 3.253000000000001,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 9,
+    "total_matches": 9,
+    "exact_matches": 9,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

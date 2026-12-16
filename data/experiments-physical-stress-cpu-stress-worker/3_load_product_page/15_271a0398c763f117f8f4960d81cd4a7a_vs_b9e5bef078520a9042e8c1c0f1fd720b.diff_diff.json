@@ -1,0 +1,86 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "8ab699a4bed7e768",
+      "spanB": "76123830669e2332",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 13.787,
+      "durationB": 0.868,
+      "delta": -12.919,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "dc902b5f07d717c6",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "dfced19ebb0ffa29",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "c77ac2d1a933cbea",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "e6c1f094846345a0",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "4c6bd99193af587e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "c998ef72d73439e8",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "641f9237e0fe7056",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products/[productId]"
+    },
+    {
+      "spanId": "5f579101a8af40c8",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "d05d979dafd88551",
+      "service": "frontend",
+      "name": "GET /api/products/{productId}"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "956ae04b2179d38e",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "3df9ea94ba1ba281",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 10,
+    "spans_in_b": 3,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 9,
+    "extra_in_b": 2,
+    "similarity_score_percent": 15.38,
+    "duration_threshold_ms": 10.0
+  }
+}

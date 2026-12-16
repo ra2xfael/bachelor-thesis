@@ -1,0 +1,90 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "39c500247220e6fc",
+      "spanB": "97077a5e90c9b9db",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 12.259,
+      "durationB": 11.002,
+      "delta": -1.2569999999999997,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "bdf39777847c0d06",
+      "spanB": "d71f28cf43f0f3a3",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.678,
+      "durationB": 11.245,
+      "delta": -1.4330000000000016,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "91625c0590dcd059",
+      "spanB": "dce2fbf7fa6ed03a",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 8.174,
+      "durationB": 9.756,
+      "delta": 1.5820000000000007,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "190109d36cd8e3ab",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "ed4ec5d95c85aa42",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "a8da10324322796e",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "06dce1da0edfb096",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "5b0eb5e1228eea60",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "e26ea78949f0f6a3",
+      "service": "frontend",
+      "name": "GET /"
+    },
+    {
+      "spanId": "ffbebd0c82c2e2bf",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 7,
+    "spans_in_b": 6,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 4,
+    "extra_in_b": 3,
+    "similarity_score_percent": 46.15,
+    "duration_threshold_ms": 10.0
+  }
+}

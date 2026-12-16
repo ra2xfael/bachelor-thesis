@@ -1,0 +1,369 @@
+{
+  "data": [
+    {
+      "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+      "spans": [
+        {
+          "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+          "spanID": "541c257b0d2f9f7f",
+          "operationName": "router jaeger egress",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+              "spanID": "1d1046efebcae5be"
+            }
+          ],
+          "startTime": 1765745361993306,
+          "duration": 2320,
+          "tags": [
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "upstream_address",
+              "type": "string",
+              "value": "10.244.1.128:16686"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "10.244.1.128:16686"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "jaeger"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "jaeger"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+          "spanID": "1d1046efebcae5be",
+          "operationName": "ingress",
+          "references": [],
+          "startTime": 1765745361993158,
+          "duration": 2498,
+          "tags": [
+            {
+              "key": "node_id",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "zone",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "guid:x-request-id",
+              "type": "string",
+              "value": "50e311bc-ab1d-9f55-b467-db3957f4e53a"
+            },
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:8080/jaeger/ui/api/traces/80387cde2f30f9624e5c64d73e9b2fdd"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "downstream_cluster",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "user_agent",
+              "type": "string",
+              "value": "python-requests/2.32.4"
+            },
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "request_size",
+              "type": "string",
+              "value": "0"
+            },
+            {
+              "key": "response_size",
+              "type": "string",
+              "value": "2452"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "jaeger"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "jaeger"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+          "spanID": "8a965d730125c066",
+          "operationName": "/api/traces/{traceID}",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "934b87e148c92ccfa8adf5ee82c6297a",
+              "spanID": "541c257b0d2f9f7f"
+            }
+          ],
+          "startTime": 1765745361995101,
+          "duration": 904,
+          "tags": [
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "net.host.name",
+              "type": "string",
+              "value": "localhost"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 8080
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 49830
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "python-requests/2.32.4"
+            },
+            {
+              "key": "http.route",
+              "type": "string",
+              "value": "/api/traces/{traceID}"
+            },
+            {
+              "key": "http.wrote_bytes",
+              "type": "int64",
+              "value": 18114
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": [
+            "clock skew adjustment disabled; not applying calculated delta of -1.087427ms"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "frontend-proxy",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend-proxy"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-proxy-5f66b589bc-tnm2r"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            }
+          ]
+        },
+        "p2": {
+          "serviceName": "jaeger-all-in-one",
+          "tags": [
+            {
+              "key": "host.name",
+              "type": "string",
+              "value": "jaeger-78d667-mg2x6"
+            },
+            {
+              "key": "os.type",
+              "type": "string",
+              "value": "linux"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "0.46.1"
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "go"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.21.0"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

@@ -1,0 +1,41 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router opentelemetry_collector_http egress|frontend-proxy:ingress/frontend-proxy:router opentelemetry_collector_http egress",
+      "spanA": "f92f077e80c5b16e",
+      "spanB": "7651a373579b8b96",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress",
+      "durationA": 26.236,
+      "durationB": 7.023,
+      "delta": -19.213,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "0a12a8c0ae141863",
+      "spanB": "96b426dbe4f5fe44",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 26.466,
+      "durationB": 7.526,
+      "delta": -18.94,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 2,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

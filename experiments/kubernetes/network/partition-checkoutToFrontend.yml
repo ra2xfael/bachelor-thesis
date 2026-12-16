@@ -1,0 +1,22 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network.partition-checkout.to.frontend
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "checkout"
+  mode: all
+  action: partition
+  duration: "1h"
+  direction: to
+  target:
+    mode: all
+    selector:
+      namespaces:
+        - otel-zoo2
+      labelSelectors:
+        "app.kubernetes.io/component": "frontend"

@@ -1,0 +1,76 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "c11a2f6e93d350b2",
+      "spanB": "d0f80b7346d6f547",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 21.969,
+      "durationB": 13.316,
+      "delta": -8.653,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "cd73339550126c8a",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "47e12bbccd3093d2",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "dafc78e1ec35f641",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "9976fe975621e8b7",
+      "service": "ad",
+      "name": "getAdsByCategory"
+    },
+    {
+      "spanId": "f47cde176d6f0749",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "ba5c71626f553cb1",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "0c33e365071e27aa",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data"
+    },
+    {
+      "spanId": "609ab30ede38e916",
+      "service": "frontend",
+      "name": "GET /api/data"
+    },
+    {
+      "spanId": "d22814c835b77353",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 9,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 8,
+    "similarity_score_percent": 18.18,
+    "duration_threshold_ms": 10.0
+  }
+}

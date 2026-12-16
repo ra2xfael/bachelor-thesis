@@ -1,0 +1,211 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "4ba4b745c5c97465",
+      "spanB": "1997c74b839aa243",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 37.0,
+      "durationB": 316.0,
+      "delta": 279.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "a18dc635256d62e4",
+      "spanB": "dde4c85fda08cfb2",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 6.7,
+      "durationB": 309.451,
+      "delta": 302.75100000000003,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "22ba86605cb02a8b",
+      "spanB": "c7f2455cf06f75d6",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 6.921,
+      "durationB": 309.684,
+      "delta": 302.76300000000003,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|getAdsByCategory|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds/ad:getAdsByCategory",
+      "spanA": "f37f9efe29ce6b48",
+      "spanB": "693548aa1a2fdd6b",
+      "service": "ad",
+      "name": "getAdsByCategory",
+      "durationA": 0.025,
+      "durationB": 0.566,
+      "delta": 0.5409999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds",
+      "spanA": "99bd260a7d9d8dbe",
+      "spanB": "bd68742a99b8ee72",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds",
+      "durationA": 2.3,
+      "durationB": 166.032,
+      "delta": 163.732,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds",
+      "spanA": "d6437605cf1d7477",
+      "spanB": "25e49c9750e501e5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds",
+      "durationA": 3.385,
+      "durationB": 306.307,
+      "delta": 302.922,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data",
+      "spanA": "7e8562fbf719da47",
+      "spanB": "cd397171b51dcb8f",
+      "service": "frontend",
+      "name": "GET /api/data",
+      "durationA": 4.975,
+      "durationB": 307.837,
+      "delta": 302.86199999999997,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data",
+      "spanA": "f67ab8ff229d9647",
+      "spanB": "e9f93f2387f4d9b6",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data",
+      "durationA": 3.965,
+      "durationB": 306.881,
+      "delta": 302.916,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "a9785daaaa05780b",
+      "spanB": "ca0eb8d3bfb327fd",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 5.503,
+      "durationB": 308.26,
+      "delta": 302.757,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "8b95febb1d0903e0",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "2f124d1c720d4681",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "079b5627907a8d2d",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "d02dddde57391361",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "e969c776fdd8242d",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "1eada7219d6063aa",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "a2850ee4e7fff132",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "0d5a52b5706e062d",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "7ccde1b1997f1b98",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "a3c6fefad245b1d0",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "623962ee1048285a",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "1a09f5a484eec2db",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "83cf153a6cf71a00",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "5652961f0216976d",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "8d199b8847a39d5b",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "316efea7516bc6a4",
+      "service": "frontend",
+      "name": "dns.lookup"
+    },
+    {
+      "spanId": "631702787b52427b",
+      "service": "frontend",
+      "name": "tcp.connect"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 26,
+    "total_matches": 9,
+    "exact_matches": 9,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 17,
+    "similarity_score_percent": 51.43,
+    "duration_threshold_ms": 10.0
+  }
+}

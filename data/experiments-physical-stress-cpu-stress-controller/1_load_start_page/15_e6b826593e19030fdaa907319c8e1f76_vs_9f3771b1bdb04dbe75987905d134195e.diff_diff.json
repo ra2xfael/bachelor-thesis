@@ -1,0 +1,86 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "bdf39777847c0d06",
+      "spanB": "966ef6722e367efb",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.678,
+      "durationB": 2.39,
+      "delta": -10.288,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "190109d36cd8e3ab",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "39c500247220e6fc",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "ed4ec5d95c85aa42",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "a8da10324322796e",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "91625c0590dcd059",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "06dce1da0edfb096",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "684890da60d0b87e",
+      "service": "frontend-proxy",
+      "name": "router flagservice egress"
+    },
+    {
+      "spanId": "a87eb3f89996889e",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "d9c29931c16e03e3",
+      "service": "flagd",
+      "name": "resolveAll"
+    },
+    {
+      "spanId": "e1b91ba359d4991a",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveAll"
+    },
+    {
+      "spanId": "a7aca34c5808972e",
+      "service": "flagd",
+      "name": "resolveAll"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 7,
+    "spans_in_b": 6,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 6,
+    "extra_in_b": 5,
+    "similarity_score_percent": 15.38,
+    "duration_threshold_ms": 10.0
+  }
+}

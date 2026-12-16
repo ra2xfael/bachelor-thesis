@@ -1,0 +1,27 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 12.5%
+========================
+Spans A: 14 | Spans B: 2
+Total Matches: 1 (Exact: 0, Soft/Fuzzy: 1)
+Missing in B: 13 | Extra in B: 1
+----------------------------------------
+
+[!] SOFT MATCHES (1)
+(Spans found but with different structure/parents)
+  - frontend-proxy ingress (Delta: -1.83ms)
+
+[-] MISSING IN TRACE B
+  - frontend-proxy router frontend egress
+  - currency Currency/Convert
+  - quote calculate-quote
+  - quote {closure}
+  - quote POST /getquote
+  - frontend-web HTTP GET
+  - shipping POST
+  - shipping oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/shipping
+  - frontend GET /api/shipping
+  - frontend GET

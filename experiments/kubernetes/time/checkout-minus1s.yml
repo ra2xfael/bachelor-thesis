@@ -1,0 +1,14 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: TimeChaos
+metadata:
+  name: dns-checkout-minus10min
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "checkout"
+  mode: all
+  duration: "1h"
+  timeOffset: "-1s"

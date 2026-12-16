@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "d4224a32c1fbf31e",
+      "spanB": "dd1524b6c95bd2ac",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 3.824,
+      "durationB": 10.787,
+      "delta": 6.963000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "7e4435356a3bd887",
+      "spanB": "5859f1309197d675",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 4.032,
+      "durationB": 10.9,
+      "delta": 6.868,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "d0a0fd0a92247372",
+      "spanB": "1634886b2188c8a5",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 3.154,
+      "durationB": 8.884,
+      "delta": 5.73,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "08f12b2432c71f20",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "d67eb2c08e5096bd",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "b0ce7d0e06ae5f2f",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "4d49d02af257d462",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

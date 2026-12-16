@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "c50ac2134ce23b6e",
+      "spanB": "c57c681b2752c151",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 13.299,
+      "durationB": 12.766,
+      "delta": -0.5329999999999995,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "1691fbfb5ac846a6",
+      "spanB": "a911d54637fe7f61",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 13.515,
+      "durationB": 13.026,
+      "delta": -0.48900000000000077,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "8f655a1d671d06e8",
+      "spanB": "586b3d9a712ef171",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 12.877,
+      "durationB": 6.837,
+      "delta": -6.040000000000001,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "5f75899a66c276a1",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "e06b5af468300a74",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "280ddc02b257d9d6",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "a3f80a572337e1d1",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

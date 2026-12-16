@@ -1,0 +1,17 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: JVMChaos
+metadata:
+  name: jvm.latency-ad.100ms
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "ad"
+  mode: all
+  action: latency
+  duration: "1h"
+  class: AdServiceImpl
+  method: getAds
+  latency: 100

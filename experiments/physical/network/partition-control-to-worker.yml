@@ -1,0 +1,14 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PhysicalMachineChaos
+metadata:
+  name: partition
+  namespace: otel-zoo2
+spec:
+  action: network-partition
+  address: ["https://192.168.226.12:31768"]
+  mode: all
+  network-partition:
+    device: end0
+    direction: from
+    ip-address: "192.168.226.11"
+  duration: "30m"

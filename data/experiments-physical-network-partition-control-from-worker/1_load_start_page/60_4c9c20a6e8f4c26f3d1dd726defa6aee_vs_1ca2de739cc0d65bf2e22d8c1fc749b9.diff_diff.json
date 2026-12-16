@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "c50ac2134ce23b6e",
+      "spanB": "7dae1c53bc38ce11",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 13.299,
+      "durationB": 15.178,
+      "delta": 1.8790000000000013,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "1691fbfb5ac846a6",
+      "spanB": "879da6fb6eaeb693",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 13.515,
+      "durationB": 15.371,
+      "delta": 1.8559999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "8f655a1d671d06e8",
+      "spanB": "9ecc3475fe05149d",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 12.877,
+      "durationB": 14.693,
+      "delta": 1.815999999999999,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "f79e69d5ba263910",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "377a1042639ee896",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "09d582d21f8f63d0",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "cd0e953327688713",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

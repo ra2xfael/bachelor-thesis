@@ -1,0 +1,90 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "d688322a4989a567",
+      "spanB": "2fa17ff3becdab77",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.732,
+      "durationB": 11.725,
+      "delta": 2.9930000000000003,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "c3519f5bcfdf95e8",
+      "spanB": "7ace5a4c6e79315b",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 8.556,
+      "durationB": 11.509,
+      "delta": 2.953000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "bf9ec76fc30af2e4",
+      "spanB": "542676894e62c0c2",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 8.037,
+      "durationB": 9.609,
+      "delta": 1.5719999999999992,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "0764198685f29ff9",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "5eca66443f4ff345",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "74692c2b970c07b8",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "590baf74e41b0454",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "1bb12d46d7cef9ea",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "31d8adfbc956645e",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "81f5dd373916c9ed",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 7,
+    "spans_in_b": 6,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 4,
+    "extra_in_b": 3,
+    "similarity_score_percent": 46.15,
+    "duration_threshold_ms": 10.0
+  }
+}

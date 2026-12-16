@@ -1,0 +1,89 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "be6d36efc823774d",
+      "spanB": "65c0e105a96c3344",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 6.639,
+      "durationB": 14.231,
+      "delta": 7.592,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "051b5d065c1a5f68",
+      "spanB": "0b6ace007de6895b",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 6.909,
+      "durationB": 14.375,
+      "delta": 7.466,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "7a91f55506ec99ea",
+      "spanB": "f751c841379e7c79",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 3.291,
+      "durationB": 13.699,
+      "delta": 10.408,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "e3caedd7faf6ccea",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "69f5f9bcea70decf",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "f73d98c2e2cf30f7",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "b7b4ba41145a2b83",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "e48116688d8e8ea8",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "8014f28175932d84",
+      "service": "frontend",
+      "name": "GET /api/products/{productId}"
+    },
+    {
+      "spanId": "837b28ed145021c5",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products/[productId]"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 10,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 0,
+    "extra_in_b": 7,
+    "similarity_score_percent": 46.15,
+    "duration_threshold_ms": 10.0
+  }
+}

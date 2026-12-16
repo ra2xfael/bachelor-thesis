@@ -1,0 +1,76 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "9236576543d3f6a1",
+      "spanB": "bf273e9d9938e394",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.424,
+      "durationB": 16.01,
+      "delta": 14.586000000000002,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "ac09f1cc0bd126e7",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "5149333d31269e09",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "1fa24a4458aad5b5",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "d2c4ce74a1d4945b",
+      "service": "ad",
+      "name": "getAdsByCategory"
+    },
+    {
+      "spanId": "9f797e7d139a20f8",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "997cdf85acb47b8f",
+      "service": "frontend",
+      "name": "GET /api/data"
+    },
+    {
+      "spanId": "5690c6c6d07b8454",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data"
+    },
+    {
+      "spanId": "a98fe5dff236e6ea",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "54a779a487ae4e06",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 9,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 8,
+    "similarity_score_percent": 18.18,
+    "duration_threshold_ms": 10.0
+  }
+}

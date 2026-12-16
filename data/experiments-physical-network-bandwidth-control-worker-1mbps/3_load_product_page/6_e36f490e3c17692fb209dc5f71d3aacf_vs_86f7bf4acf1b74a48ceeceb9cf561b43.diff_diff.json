@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "90d7bf55e4bcd0e7",
+      "spanB": "c7f2455cf06f75d6",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 0.911,
+      "durationB": 309.684,
+      "delta": 308.773,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "3fea5e95156ee607",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "734adc9be17fa742",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "dde4c85fda08cfb2",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "8b95febb1d0903e0",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "2f124d1c720d4681",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "079b5627907a8d2d",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "d02dddde57391361",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "e969c776fdd8242d",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "1eada7219d6063aa",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "a2850ee4e7fff132",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "0d5a52b5706e062d",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "7ccde1b1997f1b98",
+      "service": "flagd",
+      "name": "resolveBoolean"
+    },
+    {
+      "spanId": "1997c74b839aa243",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "a3c6fefad245b1d0",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "623962ee1048285a",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "1a09f5a484eec2db",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "83cf153a6cf71a00",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "5652961f0216976d",
+      "service": "ad",
+      "name": "flagd.evaluation.v1.Service/ResolveBoolean"
+    },
+    {
+      "spanId": "bd68742a99b8ee72",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "8d199b8847a39d5b",
+      "service": "ad",
+      "name": "resolve"
+    },
+    {
+      "spanId": "693548aa1a2fdd6b",
+      "service": "ad",
+      "name": "getAdsByCategory"
+    },
+    {
+      "spanId": "ca0eb8d3bfb327fd",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "316efea7516bc6a4",
+      "service": "frontend",
+      "name": "dns.lookup"
+    },
+    {
+      "spanId": "631702787b52427b",
+      "service": "frontend",
+      "name": "tcp.connect"
+    },
+    {
+      "spanId": "25e49c9750e501e5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "cd397171b51dcb8f",
+      "service": "frontend",
+      "name": "GET /api/data"
+    },
+    {
+      "spanId": "e9f93f2387f4d9b6",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 26,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 2,
+    "extra_in_b": 25,
+    "similarity_score_percent": 6.9,
+    "duration_threshold_ms": 10.0
+  }
+}

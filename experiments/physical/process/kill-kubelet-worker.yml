@@ -1,0 +1,14 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PhysicalMachineChaos
+metadata:
+  name: kill-kubelet-controller
+  namespace: otel-zoo2
+spec:
+  action: process
+  mode: all
+  address:
+    - "192.168.226.12:31768"
+  process:
+    process: "kubelet"
+    signal: 9
+  duration: "30m" # One-shot kill usually, but duration keeps experiment active

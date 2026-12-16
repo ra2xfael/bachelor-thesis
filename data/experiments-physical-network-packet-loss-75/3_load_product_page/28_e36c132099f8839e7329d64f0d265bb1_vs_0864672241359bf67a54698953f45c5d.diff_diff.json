@@ -1,0 +1,93 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "77f58d746392c223",
+      "spanB": "34a0beb7b613d519",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.192,
+      "durationB": 11.014,
+      "delta": 2.821999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "ac6af2efd47678d8",
+      "spanB": "dc97166d8a577a2c",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 241.0,
+      "durationB": 17.0,
+      "delta": -224.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "eb1ec2836e953c6c",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "af8c4cc759078d18",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "2b9a0eeb61aa8fd7",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "0ebc0da102f999bb",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "84f2c767480d45a3",
+      "service": "frontend",
+      "name": "GET /api/products/{productId}"
+    },
+    {
+      "spanId": "060b0995a909d1ce",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products/[productId]"
+    },
+    {
+      "spanId": "2a327d0e1d1275c0",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "b680de33ed6f75e5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "5b884a00a912343f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "f2b1620853b30d09",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 10,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 8,
+    "similarity_score_percent": 28.57,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "33554ee2bd311202",
+      "spanB": "ca76aeb368ab0c3f",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 12.357,
+      "durationB": 16.341,
+      "delta": 3.9840000000000018,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "18834d1140cedfa4",
+      "spanB": "3948c49e90eaf385",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.588,
+      "durationB": 16.774,
+      "delta": 4.186000000000002,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "f6fdb4239bd077c0",
+      "spanB": "ea50bbb68d5e27ec",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 10.981,
+      "durationB": 11.993,
+      "delta": 1.0120000000000005,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "79e455b7c038b7ec",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "4891d7e2f1b5daf2",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "edcb63014fbe4673",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "870b643add17c268",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "3ccd8e7a924e0e95",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "e5bcd905e42e8719",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "5e734fe1cba8220f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 6,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 3,
+    "extra_in_b": 4,
+    "similarity_score_percent": 46.15,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,71 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 72.94%
+========================
+Spans A: 49 | Spans B: 36
+Total Matches: 31 (Exact: 3, Soft/Fuzzy: 28)
+Missing in B: 18 | Extra in B: 5
+----------------------------------------
+
+[!] SOFT MATCHES (28)
+(Spans found but with different structure/parents)
+  - currency Currency/Convert (Delta: 0.17ms)
+  - currency Currency/Convert (Delta: -1.53ms)
+  - currency Currency/Convert (Delta: 0.06ms)
+  - flagd flagd.evaluation.v1.Service/ResolveBoolean (Delta: 0.03ms)
+  - flagd resolveBoolean (Delta: -0.04ms)
+  - flagd resolveBoolean (Delta: 0.07ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: -0.15ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 0.72ms)
+  - email sinatra.render_template (Delta: 0.22ms)
+  - email sinatra.render_template (Delta: -0.15ms)
+  - email send_email (Delta: -0.20ms)
+  - email POST /send_order_confirmation (Delta: -0.17ms)
+  - cart POST /oteldemo.CartService/GetCart (Delta: -0.03ms)
+  - checkout oteldemo.CurrencyService/Convert (Delta: -1.57ms)
+  - checkout oteldemo.CartService/GetCart (Delta: -0.47ms)
+  - checkout oteldemo.ShippingService/GetQuote (Delta: 0.44ms)
+  - checkout oteldemo.ProductCatalogService/GetProduct (Delta: 0.69ms)
+  - checkout oteldemo.ShippingService/ShipOrder (Delta: 0.15ms)
+  - checkout oteldemo.CurrencyService/Convert (Delta: 1.55ms)
+  - checkout oteldemo.CheckoutService/PlaceOrder (Delta: 12047.35ms)
+  - checkout oteldemo.PaymentService/Charge (Delta: 5.07ms)
+  - checkout oteldemo.CartService/EmptyCart (Delta: 1.38ms)
+  - checkout prepareOrderItemsAndShippingQuoteFromCart (Delta: 12032.93ms)
+  - checkout orders publish (Delta: 0.14ms)
+  - checkout HTTP POST (Delta: 0.46ms)
+  - shipping POST (Delta: 0.41ms)
+  - shipping oteldemo.ShippingService/GetQuote (Delta: 0.43ms)
+  - shipping oteldemo.ShippingService/ShipOrder (Delta: 0.01ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress 
+    A: 40.152ms -> B: 12090.006ms (Diff: 12049.85ms)
+  - frontend-proxy ingress 
+    A: 40.401ms -> B: 12090.249ms (Diff: 12049.85ms)
+  - frontend-web HTTP POST 
+    A: 68.0ms -> B: 12099.0ms (Diff: 12031.00ms)
+  - checkout oteldemo.CheckoutService/PlaceOrder (Soft)
+    A: 27.366ms -> B: 12074.713ms (Diff: 12047.35ms)
+  - checkout prepareOrderItemsAndShippingQuoteFromCart (Soft)
+    A: 14.975ms -> B: 12047.901ms (Diff: 12032.93ms)
+
+[-] MISSING IN TRACE B
+  - fraud-detection orders process
+  - cart POST
+  - cart HGET
+  - cart flagd.evaluation.v1.Service/ResolveBoolean
+  - cart HMSET
+  - cart EXPIRE
+  - cart POST /oteldemo.CartService/EmptyCart
+  - quote calculate-quote
+  - quote {closure}
+  - quote POST /getquote
+  - payment grpc.oteldemo.PaymentService/Charge
+  - payment charge
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CheckoutService/PlaceOrder
+  - frontend executing api route (pages) /api/checkout
+  - frontend POST /api/checkout
+  - frontend POST

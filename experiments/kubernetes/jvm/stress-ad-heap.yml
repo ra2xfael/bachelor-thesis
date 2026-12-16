@@ -1,0 +1,15 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: JVMChaos
+metadata:
+  name: jvm.stress-ad.heap
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "ad"
+  mode: all
+  action: stress
+  duration: "1h"
+  memType: heap

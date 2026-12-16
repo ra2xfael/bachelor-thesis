@@ -1,0 +1,33 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 9.76%
+========================
+Spans A: 14 | Spans B: 27
+Total Matches: 2 (Exact: 0, Soft/Fuzzy: 2)
+Missing in B: 12 | Extra in B: 25
+----------------------------------------
+
+[!] SOFT MATCHES (2)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: 18.51ms)
+  - frontend-proxy ingress (Delta: 18.50ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 6.589ms -> B: 25.097ms (Diff: 18.51ms)
+  - frontend-proxy ingress (Soft)
+    A: 6.811ms -> B: 25.306ms (Diff: 18.50ms)
+
+[-] MISSING IN TRACE B
+  - cart POST /oteldemo.CartService/AddItem
+  - cart POST /oteldemo.CartService/GetCart
+  - frontend-web HTTP POST
+  - frontend grpc.oteldemo.CartService/AddItem
+  - frontend grpc.oteldemo.CartService/GetCart
+  - frontend executing api route (pages) /api/cart
+  - frontend POST
+  - frontend POST /api/cart
+  - cart HGET
+  - cart EXPIRE
+  - cart HGET
+  - cart HMSET

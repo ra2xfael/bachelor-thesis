@@ -1,0 +1,101 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "currency|Currency/GetSupportedCurrencies|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/currency/frontend:executing api route (pages) /api/currency/frontend:grpc.oteldemo.CurrencyService/GetSupportedCurrencies/currency:Currency/GetSupportedCurrencies",
+      "spanA": "190109d36cd8e3ab",
+      "spanB": "0f9d8c24b70f1d37",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies",
+      "durationA": 1.22,
+      "durationB": 1.284,
+      "delta": 0.06400000000000006,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "39c500247220e6fc",
+      "spanB": "386a9c35eb58d0a4",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 12.259,
+      "durationB": 13.604,
+      "delta": 1.3449999999999989,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "bdf39777847c0d06",
+      "spanB": "051203b9955a4043",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.678,
+      "durationB": 13.71,
+      "delta": 1.032,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/currency|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/currency",
+      "spanA": "ed4ec5d95c85aa42",
+      "spanB": "0564f53cfb437fac",
+      "service": "frontend",
+      "name": "GET /api/currency",
+      "durationA": 7.838,
+      "durationB": 5.899,
+      "delta": -1.939,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/currency|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/currency/frontend:executing api route (pages) /api/currency",
+      "spanA": "a8da10324322796e",
+      "spanB": "ac66a6a456146c02",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency",
+      "durationA": 6.399,
+      "durationB": 4.882,
+      "delta": -1.5170000000000003,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "91625c0590dcd059",
+      "spanB": "b30ef71228092916",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 8.174,
+      "durationB": 6.353,
+      "delta": -1.8209999999999997,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.CurrencyService/GetSupportedCurrencies|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/currency/frontend:executing api route (pages) /api/currency/frontend:grpc.oteldemo.CurrencyService/GetSupportedCurrencies",
+      "spanA": "06dce1da0edfb096",
+      "spanB": "6d94152fc677e7fb",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies",
+      "durationA": 5.937,
+      "durationB": 4.403,
+      "delta": -1.5340000000000007,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 7,
+    "spans_in_b": 7,
+    "total_matches": 7,
+    "exact_matches": 7,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

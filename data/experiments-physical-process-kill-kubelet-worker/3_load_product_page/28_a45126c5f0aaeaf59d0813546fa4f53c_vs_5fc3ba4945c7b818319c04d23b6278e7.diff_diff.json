@@ -1,0 +1,93 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "b76706ae07701af2",
+      "spanB": "4ace02f0c41fae82",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.43,
+      "durationB": 15.726,
+      "delta": 7.296000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "273305237afe5841",
+      "spanB": "8558e581da23bf2e",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 328.0,
+      "durationB": 24.0,
+      "delta": -304.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "ea0f6e4be4722c85",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "82ca12c470818f88",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "78af63a298db3feb",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "2954f50d3b6a3bfc",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "d041da8c01c0a457",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "c068b58bbecf0fd6",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "594ac57c55b326d0",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "4f868dd1365f4b52",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "7e997ee44597dadd",
+      "service": "frontend",
+      "name": "GET /api/products/{productId}"
+    },
+    {
+      "spanId": "907fe55695b0f480",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products/[productId]"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 10,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 8,
+    "similarity_score_percent": 28.57,
+    "duration_threshold_ms": 10.0
+  }
+}

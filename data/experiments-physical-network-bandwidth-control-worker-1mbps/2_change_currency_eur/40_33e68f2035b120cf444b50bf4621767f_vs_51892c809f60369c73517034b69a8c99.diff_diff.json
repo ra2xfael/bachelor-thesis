@@ -1,0 +1,100 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "c367f2d0f73fa3d2",
+      "spanB": "e8694f876cffa659",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 8.045,
+      "durationB": 7.229,
+      "delta": -0.8159999999999998,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "d5be2412e9b4f8aa",
+      "spanB": "b3abd9d417286f76",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.285,
+      "durationB": 7.385,
+      "delta": -0.9000000000000004,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "a7835182bf0a3d9f",
+      "spanB": "4aad8946fafe1416",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 6.531,
+      "durationB": 6.731,
+      "delta": 0.20000000000000018,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "c8708b52027f2866",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "f2e447e33cfdd16c",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "a7c962459d10e53c",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "a11a0689d8911dd2",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "ecf749e8823c89a3",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "7569d83790f962cf",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "d1e54cc332126432",
+      "service": "frontend",
+      "name": "GET /"
+    },
+    {
+      "spanId": "846334cfd7d790c3",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "a3feb1e082cc6ded",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 6,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 6,
+    "extra_in_b": 3,
+    "similarity_score_percent": 40.0,
+    "duration_threshold_ms": 10.0
+  }
+}

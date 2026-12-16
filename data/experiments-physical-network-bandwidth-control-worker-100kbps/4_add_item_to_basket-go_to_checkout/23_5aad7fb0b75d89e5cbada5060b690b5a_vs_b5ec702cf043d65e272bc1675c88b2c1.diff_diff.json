@@ -1,0 +1,108 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "e9a329ae2aaba3a7",
+      "spanB": "e86a4501e8e6ca4f",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 5.555,
+      "durationB": 7.955,
+      "delta": 2.4000000000000004,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "695ffd75db8dfbbb",
+      "spanB": "47f16aa663b9708c",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 5.767,
+      "durationB": 8.379,
+      "delta": 2.611999999999999,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "45abd020aacc215f",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "f76528055e1633d9",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "3c5b60089374c996",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "610e10657dcf9bfc",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "410815ffb36728d7",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "7d05491e336ae3fa",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "27733f3f99ef29bd",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "d8a055d760495b10",
+      "service": "frontend",
+      "name": "POST /api/cart"
+    },
+    {
+      "spanId": "03bb9a8630e5f052",
+      "service": "frontend",
+      "name": "POST"
+    },
+    {
+      "spanId": "a1e38e3555cf3081",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "51c27a49794c1e05",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "2cea4bb9825f9b8f",
+      "service": "cart",
+      "name": "HMSET"
+    },
+    {
+      "spanId": "de8cfa7c7576ba92",
+      "service": "cart",
+      "name": "EXPIRE"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 14,
+    "total_matches": 2,
+    "exact_matches": 0,
+    "fuzzy_matches": 2,
+    "missing_in_b": 1,
+    "extra_in_b": 12,
+    "similarity_score_percent": 23.53,
+    "duration_threshold_ms": 10.0
+  }
+}

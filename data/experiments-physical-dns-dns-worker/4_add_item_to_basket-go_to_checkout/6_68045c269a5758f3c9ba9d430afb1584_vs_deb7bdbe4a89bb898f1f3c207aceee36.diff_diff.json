@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "161bb9d8321cb91b",
+      "spanB": "d7d687575269504d",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.9,
+      "durationB": 30.733,
+      "delta": 28.833000000000002,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "32a0b441bc8da586",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "77847c1be3036f0c",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "c7936d9461f24a2f",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "80e03c5cbf394312",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "7ba6957a75e54724",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "25b36df8b0cfd1a7",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "8e71188b4f604939",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "fe0269042869d182",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "ca47b860960530e8",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "d6d73337688ae329",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "dab92b997c704baa",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "e5c804f53f33e96b",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "155d038dbed7c0a1",
+      "service": "recommendation",
+      "name": "/oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "7917657b4b214f6e",
+      "service": "recommendation",
+      "name": "/oteldemo.RecommendationService/ListRecommendations"
+    },
+    {
+      "spanId": "4657a05dc90b62af",
+      "service": "recommendation",
+      "name": "get_product_list"
+    },
+    {
+      "spanId": "33881402b06c0ebd",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "5275b1251eb2d56f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.RecommendationService/ListRecommendations"
+    },
+    {
+      "spanId": "33335f61e1abaec5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "f8aeb3fc32d8a513",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "efc3bd2edd0d6369",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "45225cdd43f01935",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "feca5164865e3ccc",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "b7aef2569c2c0e32",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "ae7656d432edb912",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "3bfd63c2fb30a351",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/recommendations"
+    },
+    {
+      "spanId": "b2e750a06812adb1",
+      "service": "frontend",
+      "name": "GET /api/recommendations"
+    },
+    {
+      "spanId": "e0cfbed10209dce3",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 27,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 26,
+    "similarity_score_percent": 6.9,
+    "duration_threshold_ms": 10.0
+  }
+}

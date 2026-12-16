@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "982d654c3fd34cf6",
+      "spanB": "6267c93f380053a0",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 1.233,
+      "durationB": 12.751,
+      "delta": 11.517999999999999,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "01adc9678d9da1d8",
+      "spanB": "3a1e2d0dbf7d54dd",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.445,
+      "durationB": 13.062,
+      "delta": 11.616999999999999,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "92d710272139a8b2",
+      "spanB": "7d200cf00ca01da8",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 0.529,
+      "durationB": 12.103,
+      "delta": 11.574,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "b87057dc6c5a9435",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "72fdad25cf2a0986",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "9ec003de7e8769d9",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "46cd19f665607bd9",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

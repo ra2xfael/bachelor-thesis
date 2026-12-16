@@ -1,0 +1,183 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "f9691a9e84a4a921",
+      "spanB": "a72f3ab3a38c6fca",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 4.213,
+      "durationB": 28.384,
+      "delta": 24.171,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "12c31c530c7c3e3f",
+      "spanB": "3191a2401d87482b",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 330.0,
+      "durationB": 37.0,
+      "delta": -293.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "24e313cdb2888077",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "fa2135014d79328a",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "72e739946348894c",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "1907664957fcd315",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "09e659ae82db6037",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "36af7d66f5248ba9",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "b418005ac80f5156",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "b1bfaca8a85d5d8c",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "eedaff9baa9c0a5f",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "f0dd1311812658ed",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "22b4e0e4c1270330",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "8856fd3805c44928",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "61e13146f4d1cbbc",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "afd48c4d91d91981",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "729db0a528cb4d46",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "5c6125c111d5ad4e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "7568181da67923ac",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "56216e13ea80d25d",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "a08a49da473c97ec",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "e326a0d8e7829149",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "3bef783a41e4e2a3",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "7e894dee052a2b67",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "d96f0c7df9279cce",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "41e0648ac80dc4dc",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "cded0b0692738260",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "0d4d54e92bd2740d",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "59d9b3082058bdb0",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "7c6c0242a1a48156",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 28,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 26,
+    "similarity_score_percent": 12.5,
+    "duration_threshold_ms": 10.0
+  }
+}

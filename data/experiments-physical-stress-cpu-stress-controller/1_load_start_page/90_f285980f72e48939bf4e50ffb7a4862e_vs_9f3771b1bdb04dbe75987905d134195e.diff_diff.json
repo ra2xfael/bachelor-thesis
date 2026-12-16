@@ -1,0 +1,83 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router flagservice egress|frontend-proxy:ingress/frontend-proxy:router flagservice egress",
+      "spanA": "26a5930e3284f5c7",
+      "spanB": "684890da60d0b87e",
+      "service": "frontend-proxy",
+      "name": "router flagservice egress",
+      "durationA": 1.682,
+      "durationB": 2.173,
+      "delta": 0.4910000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "f73c008b0b677021",
+      "spanB": "966ef6722e367efb",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.919,
+      "durationB": 2.39,
+      "delta": 0.4710000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "flagd|resolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll/flagd:resolveAll/flagd:resolveAll",
+      "spanA": "12fccd0b39d669b7",
+      "spanB": "d9c29931c16e03e3",
+      "service": "flagd",
+      "name": "resolveAll",
+      "durationA": 0.034,
+      "durationB": 0.154,
+      "delta": 0.12,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "flagd|resolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll/flagd:resolveAll",
+      "spanA": "b05689a311d2da84",
+      "spanB": "a7aca34c5808972e",
+      "service": "flagd",
+      "name": "resolveAll",
+      "durationA": 0.14,
+      "durationB": 0.029,
+      "delta": -0.11100000000000002,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "flagd|flagd.evaluation.v1.Service/ResolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll",
+      "spanA": "f82e8183aeea32ba",
+      "spanB": "e1b91ba359d4991a",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveAll",
+      "durationA": 0.185,
+      "durationB": 0.204,
+      "delta": 0.01899999999999999,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "a87eb3f89996889e",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 5,
+    "spans_in_b": 6,
+    "total_matches": 5,
+    "exact_matches": 0,
+    "fuzzy_matches": 5,
+    "missing_in_b": 0,
+    "extra_in_b": 1,
+    "similarity_score_percent": 90.91,
+    "duration_threshold_ms": 10.0
+  }
+}

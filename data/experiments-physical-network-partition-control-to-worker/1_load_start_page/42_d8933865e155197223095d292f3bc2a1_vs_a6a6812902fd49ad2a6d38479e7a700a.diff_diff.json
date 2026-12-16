@@ -1,0 +1,95 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "33554ee2bd311202",
+      "spanB": "888b43fd7f74c039",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 12.357,
+      "durationB": 9.55,
+      "delta": -2.8069999999999986,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "18834d1140cedfa4",
+      "spanB": "bea3d5ca4b758682",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.588,
+      "durationB": 9.718,
+      "delta": -2.869999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "f6fdb4239bd077c0",
+      "spanB": "615cd8401db7f066",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 10.981,
+      "durationB": 7.716,
+      "delta": -3.2649999999999997,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "79e455b7c038b7ec",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "4891d7e2f1b5daf2",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "edcb63014fbe4673",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "9082f53a63bd6d7b",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "d7890b413385933a",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "0e3362e57954d4d5",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "44ad1941aed905b3",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "ee519cc882720d25",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 6,
+    "spans_in_b": 8,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 3,
+    "extra_in_b": 5,
+    "similarity_score_percent": 42.86,
+    "duration_threshold_ms": 10.0
+  }
+}

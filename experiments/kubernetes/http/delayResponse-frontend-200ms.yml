@@ -1,0 +1,16 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: HTTPChaos
+metadata:
+  name: http.delay.response-frontend-200ms
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "frontend"
+  mode: all
+  duration: "1h"
+  target: Response
+  delay: "200ms"
+  port: 8080

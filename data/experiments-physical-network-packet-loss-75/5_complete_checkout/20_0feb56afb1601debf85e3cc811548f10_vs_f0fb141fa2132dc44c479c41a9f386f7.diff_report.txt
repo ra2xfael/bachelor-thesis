@@ -1,0 +1,48 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 20.0%
+========================
+Spans A: 27 | Spans B: 3
+Total Matches: 3 (Exact: 0, Soft/Fuzzy: 3)
+Missing in B: 24 | Extra in B: 0
+----------------------------------------
+
+[!] SOFT MATCHES (3)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: -14.64ms)
+  - frontend-proxy ingress (Delta: -15.20ms)
+  - frontend GET (Delta: -14.73ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 17.69ms -> B: 3.051ms (Diff: -14.64ms)
+  - frontend-proxy ingress (Soft)
+    A: 18.696ms -> B: 3.497ms (Diff: -15.20ms)
+  - frontend GET (Soft)
+    A: 16.948ms -> B: 2.222ms (Diff: -14.73ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - frontend-web HTTP GET
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - recommendation get_product_list
+  - recommendation /oteldemo.ProductCatalogService/ListProducts
+  - recommendation /oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend GET /api/recommendations
+  - frontend executing api route (pages) /api/recommendations

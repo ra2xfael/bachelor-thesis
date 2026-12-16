@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "cd1e0939685f9943",
+      "spanB": "6263b3b7eb9f5cf2",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 4.62,
+      "durationB": 11.18,
+      "delta": 6.56,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "f77d34c7c04a3e43",
+      "spanB": "72ae2d83d899ce3e",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 5.261,
+      "durationB": 11.398,
+      "delta": 6.137,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "1b50aeea09601d50",
+      "spanB": "fc56f40e27197d17",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 2.641,
+      "durationB": 10.491,
+      "delta": 7.85,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "54a8e611bb4a33ae",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "199145859b69d74b",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "71731de7246f0d9c",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "44945823199ccaf2",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 7,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 4,
+    "similarity_score_percent": 60.0,
+    "duration_threshold_ms": 10.0
+  }
+}

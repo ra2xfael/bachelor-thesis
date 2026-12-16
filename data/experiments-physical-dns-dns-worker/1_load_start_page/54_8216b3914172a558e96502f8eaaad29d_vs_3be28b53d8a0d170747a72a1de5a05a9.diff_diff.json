@@ -1,0 +1,79 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "ef6ba919b2b5a6e8",
+      "spanB": "32083dc558be4ece",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 4.134,
+      "durationB": 23.894,
+      "delta": 19.759999999999998,
+      "flagged": true
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "bac63eb7ea3944f9",
+      "spanB": "ad9a5b621e0096f3",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 4.411,
+      "durationB": 24.177,
+      "delta": 19.766,
+      "flagged": true
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "1dd0c9259c2529ca",
+      "spanB": "9bed38c803a3511c",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 2.828,
+      "durationB": 17.967,
+      "delta": 15.139,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [
+    {
+      "spanId": "5c54e2b4dab5f949",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "9a4adc665e7c576f",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "186a5c0db96191e1",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "4f1ffbae51bc703a",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "025f7f464f56e9e8",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 8,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 0,
+    "extra_in_b": 5,
+    "similarity_score_percent": 54.55,
+    "duration_threshold_ms": 10.0
+  }
+}

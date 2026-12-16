@@ -1,0 +1,19 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 6.9%
+========================
+Spans A: 2 | Spans B: 27
+Total Matches: 1 (Exact: 0, Soft/Fuzzy: 1)
+Missing in B: 1 | Extra in B: 26
+----------------------------------------
+
+[!] SOFT MATCHES (1)
+(Spans found but with different structure/parents)
+  - frontend-proxy ingress (Delta: 20.64ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy ingress (Soft)
+    A: 2.694ms -> B: 23.33ms (Diff: 20.64ms)
+
+[-] MISSING IN TRACE B
+  - frontend-proxy router opentelemetry_collector_http egress

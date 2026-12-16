@@ -1,0 +1,76 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "b361aae7bcf79abc",
+      "spanB": "4c039fd54b3b2130",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 2.28,
+      "durationB": 20.06,
+      "delta": 17.779999999999998,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "05ac82bee7b7b502",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "6496cede3b09c011",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "ae6497aca949fe83",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "fd154db120f2d77a",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "78f88115a92c3278",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "b8ce08ae0517bd92",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "194375c974d6d636",
+      "service": "frontend",
+      "name": "GET /api/products"
+    },
+    {
+      "spanId": "8f71f3c5729d748d",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "6e6deda7ac7c3f8e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 8,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 2,
+    "extra_in_b": 7,
+    "similarity_score_percent": 18.18,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "3d4b6b80ad2d6e1d",
+      "spanB": "29d836bc07e49ae1",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 9.226,
+      "durationB": 8.442,
+      "delta": -0.7840000000000007,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|getAdsByCategory|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds/ad:getAdsByCategory",
+      "spanA": "19d41ae64e56e60b",
+      "spanB": "fd43e8f38ae52459",
+      "service": "ad",
+      "name": "getAdsByCategory",
+      "durationA": 0.034,
+      "durationB": 0.089,
+      "delta": 0.05499999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds",
+      "spanA": "d8c43344d92031a5",
+      "spanB": "9c505a4b8efb7ce5",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds",
+      "durationA": 2.239,
+      "durationB": 3.615,
+      "delta": 1.3760000000000003,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "8b3323fd6417dc2d",
+      "spanB": "8b2a6eaa1d07de45",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 9.43,
+      "durationB": 8.917,
+      "delta": -0.5129999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "ef6cd0fd47dc99c7",
+      "spanB": "5136c7ca03b70d86",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 285.0,
+      "durationB": 81.0,
+      "delta": -204.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds",
+      "spanA": "000f0bad2f110ad9",
+      "spanB": "a78cd25e1386823e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds",
+      "durationA": 4.518,
+      "durationB": 5.499,
+      "delta": 0.9809999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data",
+      "spanA": "9559cfbb43be54b6",
+      "spanB": "23cad561ab4dc50f",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data",
+      "durationA": 4.988,
+      "durationB": 6.036,
+      "delta": 1.0479999999999992,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "24522af2c8d4fd3a",
+      "spanB": "6a01908c06f98b09",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 6.685,
+      "durationB": 7.7,
+      "delta": 1.0150000000000006,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data",
+      "spanA": "c50f16538dd90900",
+      "spanB": "9c4fe5e10f064f2b",
+      "service": "frontend",
+      "name": "GET /api/data",
+      "durationA": 6.0,
+      "durationB": 7.192,
+      "delta": 1.1920000000000002,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 9,
+    "total_matches": 9,
+    "exact_matches": 9,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

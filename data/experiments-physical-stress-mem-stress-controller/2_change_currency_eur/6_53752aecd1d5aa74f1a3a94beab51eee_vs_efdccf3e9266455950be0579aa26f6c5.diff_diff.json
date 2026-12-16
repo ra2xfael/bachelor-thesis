@@ -1,0 +1,171 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "0a12a8c0ae141863",
+      "spanB": "0870a306b93b38b2",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 26.466,
+      "durationB": 29.381,
+      "delta": 2.914999999999999,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "f92f077e80c5b16e",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "1aae2e2c26c1e2d0",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "ce6c7f64ef67d969",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "31430ec4ab48dcc2",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "dc5a8cc69d6c205f",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "740ce593fafd2944",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "28fdc68068487a76",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "58edaea95337b515",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "25892d9d5e10a48e",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "697af3a8c6bffdc2",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "e7103518b8dcbad2",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "3395a43209d7784d",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "177852269c321106",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "3652be9091989d7d",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "030080a17e72c69b",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "071c2b97fddb75a1",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "a4b0ac08a952b24f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "43576d4845df6949",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "76d77d1564531051",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "eb5257a53bc223b5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "338ab06a0a71aaf8",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "e6e377512a23f3a5",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "8aaa6e4d2a776440",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "450c257fa21c5c35",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "643ce2d3287fe1ca",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "5055b8381e5364cc",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "6310997330a28470",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "83546f23970b36e0",
+      "service": "frontend",
+      "name": "GET /api/products"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 28,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 27,
+    "similarity_score_percent": 6.67,
+    "duration_threshold_ms": 10.0
+  }
+}

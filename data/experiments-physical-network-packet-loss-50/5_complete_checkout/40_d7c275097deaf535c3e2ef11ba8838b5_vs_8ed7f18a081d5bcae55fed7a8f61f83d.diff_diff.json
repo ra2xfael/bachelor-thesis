@@ -1,0 +1,100 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "ad25d393c1b93b2e",
+      "spanB": "f7f6536276ef493a",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 7.846,
+      "durationB": 13.594,
+      "delta": 5.747999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "ba548ab4f0a2f5ca",
+      "spanB": "e7a2e633c171c43e",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 7.687,
+      "durationB": 13.388,
+      "delta": 5.701,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "bae552ea4f162c59",
+      "spanB": "849fcc4b322a60fe",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 7.168,
+      "durationB": 10.351,
+      "delta": 3.1830000000000007,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "a8da65d64e2c4ed0",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "d302e86bb322325c",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "46d653668ec7c961",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "d8cb54182220b13c",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "517cbfa0578352f9",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "fc85c9ed9d765413",
+      "service": "ad",
+      "name": "getAdsByCategory"
+    },
+    {
+      "spanId": "c1132bf1319e6a23",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds"
+    },
+    {
+      "spanId": "fa77c4996b643546",
+      "service": "frontend",
+      "name": "GET /api/data"
+    },
+    {
+      "spanId": "d8daea93e137b2a5",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 6,
+    "spans_in_b": 9,
+    "total_matches": 3,
+    "exact_matches": 0,
+    "fuzzy_matches": 3,
+    "missing_in_b": 3,
+    "extra_in_b": 6,
+    "similarity_score_percent": 40.0,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,62 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 23.68%
+========================
+Spans A: 49 | Spans B: 27
+Total Matches: 9 (Exact: 0, Soft/Fuzzy: 9)
+Missing in B: 40 | Extra in B: 18
+----------------------------------------
+
+[!] SOFT MATCHES (9)
+(Spans found but with different structure/parents)
+  - currency Currency/Convert (Delta: 2.90ms)
+  - currency Currency/Convert (Delta: 0.42ms)
+  - frontend-proxy router frontend egress (Delta: -7.28ms)
+  - currency Currency/Convert (Delta: 4.73ms)
+  - frontend-proxy ingress (Delta: -7.36ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: -1.04ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: -1.17ms)
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct (Delta: -0.63ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert (Delta: 3.61ms)
+
+[-] MISSING IN TRACE B
+  - flagd flagd.evaluation.v1.Service/ResolveBoolean
+  - flagd resolveBoolean
+  - flagd resolveBoolean
+  - frontend-web HTTP POST
+  - fraud-detection orders process
+  - email sinatra.render_template
+  - email sinatra.render_template
+  - email send_email
+  - email POST /send_order_confirmation
+  - cart POST
+  - cart HGET
+  - cart flagd.evaluation.v1.Service/ResolveBoolean
+  - cart POST /oteldemo.CartService/GetCart
+  - cart HMSET
+  - cart EXPIRE
+  - cart POST /oteldemo.CartService/EmptyCart
+  - quote calculate-quote
+  - checkout oteldemo.CurrencyService/Convert
+  - quote {closure}
+  - quote POST /getquote
+  - checkout oteldemo.CartService/GetCart
+  - checkout oteldemo.ShippingService/GetQuote
+  - checkout oteldemo.ProductCatalogService/GetProduct
+  - checkout oteldemo.ShippingService/ShipOrder
+  - checkout oteldemo.CurrencyService/Convert
+  - checkout oteldemo.CheckoutService/PlaceOrder
+  - checkout oteldemo.PaymentService/Charge
+  - checkout oteldemo.CartService/EmptyCart
+  - checkout prepareOrderItemsAndShippingQuoteFromCart
+  - checkout orders publish
+  - checkout HTTP POST
+  - shipping POST
+  - shipping oteldemo.ShippingService/GetQuote
+  - shipping oteldemo.ShippingService/ShipOrder
+  - payment grpc.oteldemo.PaymentService/Charge
+  - payment charge
+  - frontend grpc.oteldemo.CheckoutService/PlaceOrder
+  - frontend executing api route (pages) /api/checkout
+  - frontend POST /api/checkout
+  - frontend POST

@@ -1,0 +1,125 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "4ba4b745c5c97465",
+      "spanB": "c38fb1d02bb1cdde",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 37.0,
+      "durationB": 56.0,
+      "delta": 19.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "a18dc635256d62e4",
+      "spanB": "1ed85572df25d507",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 6.7,
+      "durationB": 12.221,
+      "delta": 5.521,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "22ba86605cb02a8b",
+      "spanB": "008b64d2570a1405",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 6.921,
+      "durationB": 12.55,
+      "delta": 5.6290000000000004,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|getAdsByCategory|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds/ad:getAdsByCategory",
+      "spanA": "f37f9efe29ce6b48",
+      "spanB": "c08bb14326a4e8ac",
+      "service": "ad",
+      "name": "getAdsByCategory",
+      "durationA": 0.025,
+      "durationB": 0.07,
+      "delta": 0.045000000000000005,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "ad|oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds/ad:oteldemo.AdService/GetAds",
+      "spanA": "99bd260a7d9d8dbe",
+      "spanB": "47e4dcd189835e26",
+      "service": "ad",
+      "name": "oteldemo.AdService/GetAds",
+      "durationA": 2.3,
+      "durationB": 4.322,
+      "delta": 2.0220000000000002,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|grpc.oteldemo.AdService/GetAds|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data/frontend:grpc.oteldemo.AdService/GetAds",
+      "spanA": "d6437605cf1d7477",
+      "spanB": "21b7de7bcdb31ae1",
+      "service": "frontend",
+      "name": "grpc.oteldemo.AdService/GetAds",
+      "durationA": 3.385,
+      "durationB": 7.728,
+      "delta": 4.343,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data",
+      "spanA": "7e8562fbf719da47",
+      "spanB": "5a7b2a9d25ff84d1",
+      "service": "frontend",
+      "name": "GET /api/data",
+      "durationA": 4.975,
+      "durationB": 10.393,
+      "delta": 5.418000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|executing api route (pages) /api/data|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET/frontend:GET /api/data/frontend:executing api route (pages) /api/data",
+      "spanA": "f67ab8ff229d9647",
+      "spanB": "80f9dffe9cab4473",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/data",
+      "durationA": 3.965,
+      "durationB": 8.73,
+      "delta": 4.765000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "a9785daaaa05780b",
+      "spanB": "0385372e176793ac",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 5.503,
+      "durationB": 10.959,
+      "delta": 5.4559999999999995,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 9,
+    "spans_in_b": 9,
+    "total_matches": 9,
+    "exact_matches": 9,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

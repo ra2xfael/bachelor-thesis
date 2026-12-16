@@ -1,0 +1,108 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "b1008fe91b2c00ee",
+      "spanB": "bac0b6ddaa90a283",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 4.154,
+      "durationB": 14.949,
+      "delta": 10.795,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "b168dd97e7904310",
+      "spanB": "f90845bfe5be6e0a",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 225.0,
+      "durationB": 22.0,
+      "delta": -203.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "426e8308735f3f79",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "b5a0abe95a20e4ab",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "9c6dbdc3edd10cb9",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "4438fc956df47b6b",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "775eba3f7cec8b25",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "900a17e4936d38bf",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "5a3c9e6eac2c2b5a",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "b0fa2e890ef83a06",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "363b91645b126761",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "4922ed57bd2b5782",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "d7c863f4354c9964",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "7d12ce6650c4da3d",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "75862c8bf7a423a9",
+      "service": "cart",
+      "name": "HGET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 13,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 11,
+    "similarity_score_percent": 23.53,
+    "duration_threshold_ms": 10.0
+  }
+}

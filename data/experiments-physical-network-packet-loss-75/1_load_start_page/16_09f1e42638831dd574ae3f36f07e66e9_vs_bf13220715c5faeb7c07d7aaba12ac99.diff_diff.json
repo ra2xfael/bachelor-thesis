@@ -1,0 +1,81 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "b361aae7bcf79abc",
+      "spanB": "ed97ddf98018c241",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 2.28,
+      "durationB": 17.428,
+      "delta": 15.148000000000001,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "05ac82bee7b7b502",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "6496cede3b09c011",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "8502d90bfe939cb9",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "7d39ca56e74fbc03",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "a86e8160293c09ee",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "05502d5c2f1e8552",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "0c5c15ef6f55e858",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "b4d9cd484f377417",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "e0948f0cf056f362",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "56c1026bc773cbfd",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 9,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 2,
+    "extra_in_b": 8,
+    "similarity_score_percent": 16.67,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "data": [
+    {
+      "traceID": "f2e88f84e99e90985f08894e78c248ba",
+      "spans": [
+        {
+          "traceID": "f2e88f84e99e90985f08894e78c248ba",
+          "spanID": "5f81640e18267022",
+          "operationName": "ingress",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "f2e88f84e99e90985f08894e78c248ba",
+              "spanID": "a8f327cc051d9351"
+            }
+          ],
+          "startTime": 1765788262789885,
+          "duration": 731784,
+          "tags": [
+            {
+              "key": "node_id",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "zone",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "key": "guid:x-request-id",
+              "type": "string",
+              "value": "8fd39d3e-6475-961a-9e91-a97416766b2e"
+            },
+            {
+              "key": "http.url",
+              "type": "string",
+              "value": "http://localhost:8080/images/products/StarsenseExplorer.jpg"
+            },
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "downstream_cluster",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "request_size",
+              "type": "string",
+              "value": "0"
+            },
+            {
+              "key": "response_size",
+              "type": "string",
+              "value": "29713"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "image-provider"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "image-provider"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=a8f327cc051d9351; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "f2e88f84e99e90985f08894e78c248ba",
+          "spanID": "4b3a6e8b434e1ed6",
+          "operationName": "router image-provider egress",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "f2e88f84e99e90985f08894e78c248ba",
+              "spanID": "5f81640e18267022"
+            }
+          ],
+          "startTime": 1765788262790073,
+          "duration": 731552,
+          "tags": [
+            {
+              "key": "http.protocol",
+              "type": "string",
+              "value": "HTTP/1.1"
+            },
+            {
+              "key": "upstream_address",
+              "type": "string",
+              "value": "10.100.42.108:8081"
+            },
+            {
+              "key": "peer.address",
+              "type": "string",
+              "value": "10.100.42.108:8081"
+            },
+            {
+              "key": "component",
+              "type": "string",
+              "value": "proxy"
+            },
+            {
+              "key": "upstream_cluster",
+              "type": "string",
+              "value": "image-provider"
+            },
+            {
+              "key": "upstream_cluster.name",
+              "type": "string",
+              "value": "image-provider"
+            },
+            {
+              "key": "http.status_code",
+              "type": "string",
+              "value": "200"
+            },
+            {
+              "key": "response_flags",
+              "type": "string",
+              "value": "-"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "client"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "f2e88f84e99e90985f08894e78c248ba",
+          "spanID": "555d934c3aa68db8",
+          "operationName": "image-provider",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "f2e88f84e99e90985f08894e78c248ba",
+              "spanID": "4b3a6e8b434e1ed6"
+            }
+          ],
+          "startTime": 1765788262792000,
+          "duration": 0,
+          "tags": [
+            {
+              "key": "http.method",
+              "type": "string",
+              "value": "GET"
+            },
+            {
+              "key": "http.target",
+              "type": "string",
+              "value": "/products/StarsenseExplorer.jpg"
+            },
+            {
+              "key": "http.scheme",
+              "type": "string",
+              "value": "http"
+            },
+            {
+              "key": "http.flavor",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "http.user_agent",
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+            },
+            {
+              "key": "http.request_content_length",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "http.response_content_length",
+              "type": "int64",
+              "value": 29713
+            },
+            {
+              "key": "http.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "net.host.name",
+              "type": "string",
+              "value": "_"
+            },
+            {
+              "key": "net.host.port",
+              "type": "int64",
+              "value": 8081
+            },
+            {
+              "key": "net.sock.peer.addr",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "net.sock.peer.port",
+              "type": "int64",
+              "value": 36862
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "internal.span.format",
+              "type": "string",
+              "value": "otlp"
+            }
+          ],
+          "logs": [],
+          "processID": "p2",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "frontend-proxy",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "frontend-proxy"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba11"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.0.37"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "frontend-proxy-5f66b589bc-tnm2r"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:01Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "2029e10c-7921-4f0d-9662-eff61a894e77"
+            },
+            {
+              "key": "service.namespace",
+              "type": "string",
+              "value": "opentelemetry-demo"
+            },
+            {
+              "key": "service.version",
+              "type": "string",
+              "value": "2.0.2"
+            }
+          ]
+        },
+        "p2": {
+          "serviceName": "image-provider",
+          "tags": [
+            {
+              "key": "k8s.deployment.name",
+              "type": "string",
+              "value": "image-provider"
+            },
+            {
+              "key": "k8s.namespace.name",
+              "type": "string",
+              "value": "otel-zoo2"
+            },
+            {
+              "key": "k8s.node.name",
+              "type": "string",
+              "value": "ba12"
+            },
+            {
+              "key": "k8s.pod.ip",
+              "type": "string",
+              "value": "10.244.1.136"
+            },
+            {
+              "key": "k8s.pod.name",
+              "type": "string",
+              "value": "image-provider-5d8898c5cf-r9564"
+            },
+            {
+              "key": "k8s.pod.start_time",
+              "type": "string",
+              "value": "2025-12-14T11:12:03Z"
+            },
+            {
+              "key": "k8s.pod.uid",
+              "type": "string",
+              "value": "61f64a5d-34e3-49af-9b42-080b54837d9a"
+            },
+            {
+              "key": "otel.library.name",
+              "type": "string",
+              "value": "nginx"
+            },
+            {
+              "key": "otel.library.version",
+              "type": "string",
+              "value": "1.27.0"
+            },
+            {
+              "key": "service.instance.id",
+              "type": "string",
+              "value": "61f64a5d-34e3-49af-9b42-080b54837d9a"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

@@ -1,0 +1,17 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 0.0%
+========================
+Spans A: 7 | Spans B: 3
+Total Matches: 0 (Exact: 0, Soft/Fuzzy: 0)
+Missing in B: 7 | Extra in B: 3
+----------------------------------------
+
+[-] MISSING IN TRACE B
+  - currency Currency/GetSupportedCurrencies
+  - frontend-proxy router frontend egress
+  - frontend-proxy ingress
+  - frontend GET /api/currency
+  - frontend executing api route (pages) /api/currency
+  - frontend GET
+  - frontend grpc.oteldemo.CurrencyService/GetSupportedCurrencies

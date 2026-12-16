@@ -1,0 +1,24 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 34.78%
+========================
+Spans A: 14 | Spans B: 9
+Total Matches: 4 (Exact: 4, Soft/Fuzzy: 0)
+Missing in B: 10 | Extra in B: 5
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-web HTTP GET 
+    A: 229.0ms -> B: 101.0ms (Diff: -128.00ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - quote calculate-quote
+  - quote {closure}
+  - quote POST /getquote
+  - shipping POST
+  - shipping oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.ShippingService/GetQuote
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/shipping
+  - frontend GET /api/shipping

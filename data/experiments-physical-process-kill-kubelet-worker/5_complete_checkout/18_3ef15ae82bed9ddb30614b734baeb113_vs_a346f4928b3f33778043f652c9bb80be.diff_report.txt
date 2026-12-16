@@ -1,0 +1,48 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 18.18%
+========================
+Spans A: 27 | Spans B: 6
+Total Matches: 3 (Exact: 0, Soft/Fuzzy: 3)
+Missing in B: 24 | Extra in B: 3
+----------------------------------------
+
+[!] SOFT MATCHES (3)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: -14.82ms)
+  - frontend-proxy ingress (Delta: -15.10ms)
+  - frontend GET (Delta: -14.54ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 22.756ms -> B: 7.937ms (Diff: -14.82ms)
+  - frontend-proxy ingress (Soft)
+    A: 23.192ms -> B: 8.092ms (Diff: -15.10ms)
+  - frontend GET (Soft)
+    A: 21.995ms -> B: 7.458ms (Diff: -14.54ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - currency Currency/Convert
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - frontend-web HTTP GET
+  - recommendation get_product_list
+  - recommendation /oteldemo.RecommendationService/ListRecommendations
+  - recommendation /oteldemo.ProductCatalogService/ListProducts
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend executing api route (pages) /api/recommendations
+  - frontend GET /api/recommendations

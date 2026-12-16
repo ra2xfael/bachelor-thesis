@@ -1,0 +1,20 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 27 | Spans B: 27
+Total Matches: 27 (Exact: 27, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress 
+    A: 30.155ms -> B: 40.753ms (Diff: 10.60ms)
+  - frontend-proxy ingress 
+    A: 30.367ms -> B: 40.956ms (Diff: 10.59ms)
+  - frontend-web HTTP GET 
+    A: 245.0ms -> B: 62.0ms (Diff: -183.00ms)
+  - frontend GET /api/recommendations 
+    A: 28.325ms -> B: 38.596ms (Diff: 10.27ms)
+  - frontend GET 
+    A: 29.568ms -> B: 39.621ms (Diff: 10.05ms)

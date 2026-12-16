@@ -1,0 +1,22 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 20.0%
+========================
+Spans A: 3 | Spans B: 27
+Total Matches: 3 (Exact: 0, Soft/Fuzzy: 3)
+Missing in B: 0 | Extra in B: 24
+----------------------------------------
+
+[!] SOFT MATCHES (3)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: 38.48ms)
+  - frontend-proxy ingress (Delta: 38.26ms)
+  - frontend GET (Delta: 38.21ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 1.664ms -> B: 40.147ms (Diff: 38.48ms)
+  - frontend-proxy ingress (Soft)
+    A: 2.073ms -> B: 40.331ms (Diff: 38.26ms)
+  - frontend GET (Soft)
+    A: 0.888ms -> B: 39.095ms (Diff: 38.21ms)

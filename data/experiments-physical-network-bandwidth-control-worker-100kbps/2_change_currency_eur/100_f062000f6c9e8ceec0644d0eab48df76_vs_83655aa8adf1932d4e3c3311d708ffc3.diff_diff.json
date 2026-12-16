@@ -1,0 +1,65 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router image-provider egress|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router image-provider egress",
+      "spanA": "f410b67607fa2b42",
+      "spanB": "8189f2717c53e7d7",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress",
+      "durationA": 2.902,
+      "durationB": 6.257,
+      "delta": 3.3549999999999995,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "57cc6dc1f2385452",
+      "spanB": "054d2158b6c974e8",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 423.0,
+      "durationB": 67.0,
+      "delta": -356.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "619fd18c34073108",
+      "spanB": "c3a1f0784ae5a3d9",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 3.333,
+      "durationB": 6.799,
+      "delta": 3.466,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "image-provider|image-provider|frontend-web:HTTP GET/frontend-proxy:ingress/frontend-proxy:router image-provider egress/image-provider:image-provider",
+      "spanA": "1d57ab04a5277a05",
+      "spanB": "94907bd6c23421fb",
+      "service": "image-provider",
+      "name": "image-provider",
+      "durationA": 0.0,
+      "durationB": 0.0,
+      "delta": 0.0,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 4,
+    "total_matches": 4,
+    "exact_matches": 4,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

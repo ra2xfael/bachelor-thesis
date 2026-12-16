@@ -1,0 +1,14 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PhysicalMachineChaos
+metadata:
+  name: cpu-stress-controller
+  namespace: otel-zoo2
+spec:
+  action: stress-cpu
+  mode: all
+  address:
+    - "192.168.226.11:31768"
+  stress-cpu:
+    workers: 4
+    load: 100
+  duration: "30m"

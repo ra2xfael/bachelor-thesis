@@ -1,0 +1,26 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network.bandwidth-from.imageprovider-1mbps
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "image-provider"
+  mode: all
+  action: bandwidth
+  duration: "1h"
+  bandwidth:
+    rate: "1mbps"
+    limit: 15000
+    buffer: 15000
+  direction: to
+  target:
+    mode: all
+    selector:
+      namespaces:
+        - otel-zoo2
+      labelSelectors:
+        "app.kubernetes.io/component": "frontend-proxy"

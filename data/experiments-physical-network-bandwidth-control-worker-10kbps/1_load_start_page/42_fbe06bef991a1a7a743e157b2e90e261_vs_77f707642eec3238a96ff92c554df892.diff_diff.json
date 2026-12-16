@@ -1,0 +1,95 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "fb8cac49aabc9092",
+      "spanB": "8642313667f72984",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 7.881,
+      "durationB": 7.784,
+      "delta": -0.09700000000000042,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "ce3b84db6ce4816f",
+      "spanB": "b516d9432e320e0d",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 8.278,
+      "durationB": 8.015,
+      "delta": -0.2629999999999999,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend|GET|frontend-proxy:ingress/frontend-proxy:router frontend egress/frontend:GET",
+      "spanA": "7d040f80936e6614",
+      "spanB": "5cbc892a4ddc4a0f",
+      "service": "frontend",
+      "name": "GET",
+      "durationA": 4.816,
+      "durationB": 6.591,
+      "delta": 1.7750000000000004,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "9cfb6670706ed882",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "ce96a841072244b5",
+      "service": "frontend",
+      "name": "GET /api/cart"
+    },
+    {
+      "spanId": "18d519a27cd97ec6",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "5601d864a81a1f05",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "234b85f5e1c9c4cc",
+      "service": "cart",
+      "name": "HGET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "bf576256e39b0d69",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "021234bd48cef552",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "7c4b20dae82c4fb3",
+      "service": "frontend",
+      "name": "GET /"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 8,
+    "spans_in_b": 6,
+    "total_matches": 3,
+    "exact_matches": 3,
+    "fuzzy_matches": 0,
+    "missing_in_b": 5,
+    "extra_in_b": 3,
+    "similarity_score_percent": 42.86,
+    "duration_threshold_ms": 10.0
+  }
+}

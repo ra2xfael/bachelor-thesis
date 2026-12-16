@@ -1,0 +1,86 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "bdf39777847c0d06",
+      "spanB": "0bd5918c3cb73365",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 12.678,
+      "durationB": 3.032,
+      "delta": -9.646,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "190109d36cd8e3ab",
+      "service": "currency",
+      "name": "Currency/GetSupportedCurrencies"
+    },
+    {
+      "spanId": "39c500247220e6fc",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "ed4ec5d95c85aa42",
+      "service": "frontend",
+      "name": "GET /api/currency"
+    },
+    {
+      "spanId": "a8da10324322796e",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/currency"
+    },
+    {
+      "spanId": "91625c0590dcd059",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "06dce1da0edfb096",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/GetSupportedCurrencies"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "3efd36c1ebb99d93",
+      "service": "frontend-proxy",
+      "name": "router flagservice egress"
+    },
+    {
+      "spanId": "d3153785b529db7c",
+      "service": "flagd",
+      "name": "resolveAll"
+    },
+    {
+      "spanId": "954dbb405e03a51b",
+      "service": "flagd",
+      "name": "resolveAll"
+    },
+    {
+      "spanId": "3ad8558a541d819f",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveAll"
+    },
+    {
+      "spanId": "99d598199625ad47",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 7,
+    "spans_in_b": 6,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 6,
+    "extra_in_b": 5,
+    "similarity_score_percent": 15.38,
+    "duration_threshold_ms": 10.0
+  }
+}

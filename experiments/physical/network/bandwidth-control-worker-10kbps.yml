@@ -1,0 +1,16 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PhysicalMachineChaos
+metadata:
+  name: bandwidth-follower-to-leader-10kbps
+  namespace: otel-zoo2
+spec:
+  action: network-bandwidth
+  address: ["https://192.168.226.11:31768"]
+  mode: one
+  network-bandwidth:
+    device: end0
+    rate: "10kbps"
+    limit: 1000
+    buffer: 10000
+    ip-address: "192.168.226.12"
+  duration: "30m"

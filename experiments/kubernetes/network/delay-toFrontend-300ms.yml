@@ -1,0 +1,19 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network.delay-to.frontend-200ms
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "frontend"
+  mode: all
+  action: delay
+  duration: "1h"
+  delay:
+    latency: "300ms"
+    correlation: "0"
+    jitter: "0ms"
+  direction: to

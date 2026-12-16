@@ -1,0 +1,24 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 14 | Spans B: 14
+Total Matches: 14 (Exact: 14, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy ingress 
+    A: 15.071ms -> B: 35.919ms (Diff: 20.85ms)
+  - frontend-proxy router frontend egress 
+    A: 14.784ms -> B: 35.564ms (Diff: 20.78ms)
+  - frontend-web HTTP GET 
+    A: 229.0ms -> B: 71.0ms (Diff: -158.00ms)
+  - frontend grpc.oteldemo.ShippingService/GetQuote 
+    A: 5.528ms -> B: 17.039ms (Diff: 11.51ms)
+  - frontend executing api route (pages) /api/shipping 
+    A: 12.582ms -> B: 26.782ms (Diff: 14.20ms)
+  - frontend GET /api/shipping 
+    A: 13.432ms -> B: 29.058ms (Diff: 15.63ms)
+  - frontend GET 
+    A: 13.915ms -> B: 29.878ms (Diff: 15.96ms)

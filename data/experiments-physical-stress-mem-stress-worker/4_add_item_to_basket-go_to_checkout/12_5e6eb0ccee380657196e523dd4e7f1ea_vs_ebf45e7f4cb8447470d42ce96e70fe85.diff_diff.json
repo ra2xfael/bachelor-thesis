@@ -1,0 +1,101 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "21b53d5ff8351a6d",
+      "spanB": "8e465afcf9a0f75b",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 23.596,
+      "durationB": 9.206,
+      "delta": -14.39,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "aff7ad1f22b2b7e3",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "dbb65e373f6890ab",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "1177a5b46e29dab0",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "420673cec6efdabd",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "02f4ea1ee45b9b40",
+      "service": "frontend",
+      "name": "POST"
+    },
+    {
+      "spanId": "f3d334ee3b18561c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "7f46ad33da4ec282",
+      "service": "frontend",
+      "name": "POST /api/cart"
+    },
+    {
+      "spanId": "504d973186fe91db",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "eb2584ac1e965796",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "09711df779eee1c1",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "d1b5637410d03382",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "e9c257d957a0c331",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "2b3f9265dad44ba6",
+      "service": "cart",
+      "name": "HMSET"
+    },
+    {
+      "spanId": "6bf544d592ca7d6f",
+      "service": "cart",
+      "name": "EXPIRE"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 14,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 13,
+    "similarity_score_percent": 12.5,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,16 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 90.91%
+========================
+Spans A: 5 | Spans B: 6
+Total Matches: 5 (Exact: 0, Soft/Fuzzy: 5)
+Missing in B: 0 | Extra in B: 1
+----------------------------------------
+
+[!] SOFT MATCHES (5)
+(Spans found but with different structure/parents)
+  - frontend-proxy router flagservice egress (Delta: 0.33ms)
+  - frontend-proxy ingress (Delta: 0.28ms)
+  - flagd resolveAll (Delta: -0.01ms)
+  - flagd resolveAll (Delta: -0.02ms)
+  - flagd flagd.evaluation.v1.Service/ResolveAll (Delta: -0.01ms)

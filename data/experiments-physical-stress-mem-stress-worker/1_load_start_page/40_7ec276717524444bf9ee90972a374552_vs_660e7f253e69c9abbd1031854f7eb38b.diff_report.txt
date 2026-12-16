@@ -1,0 +1,20 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 40.0%
+========================
+Spans A: 7 | Spans B: 8
+Total Matches: 3 (Exact: 0, Soft/Fuzzy: 3)
+Missing in B: 4 | Extra in B: 5
+----------------------------------------
+
+[!] SOFT MATCHES (3)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: -0.49ms)
+  - frontend-proxy ingress (Delta: -0.56ms)
+  - frontend GET (Delta: -3.56ms)
+
+[-] MISSING IN TRACE B
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - frontend executing api route (pages) /api/products
+  - frontend GET /api/products
+  - frontend grpc.oteldemo.ProductCatalogService/ListProducts

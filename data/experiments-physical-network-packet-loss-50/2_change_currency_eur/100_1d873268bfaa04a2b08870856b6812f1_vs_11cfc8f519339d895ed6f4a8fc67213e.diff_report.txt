@@ -1,0 +1,36 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 28 | Spans B: 28
+Total Matches: 28 (Exact: 28, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - currency Currency/Convert 
+    A: 4.165ms -> B: 22.151ms (Diff: 17.99ms)
+  - currency Currency/Convert 
+    A: 6.111ms -> B: 20.318ms (Diff: 14.21ms)
+  - currency Currency/Convert 
+    A: 8.498ms -> B: 23.19ms (Diff: 14.69ms)
+  - currency Currency/Convert 
+    A: 11.638ms -> B: 24.78ms (Diff: 13.14ms)
+  - frontend-web HTTP GET 
+    A: 62.0ms -> B: 46.0ms (Diff: -16.00ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 9.041ms -> B: 25.8ms (Diff: 16.76ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 19.343ms -> B: 8.68ms (Diff: -10.66ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 14.541ms -> B: 27.429ms (Diff: 12.89ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 16.53ms -> B: 30.095ms (Diff: 13.56ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 18.387ms -> B: 29.418ms (Diff: 11.03ms)
+  - frontend GET /api/products 
+    A: 25.416ms -> B: 35.944ms (Diff: 10.53ms)
+  - frontend executing api route (pages) /api/products 
+    A: 24.443ms -> B: 35.132ms (Diff: 10.69ms)
+  - frontend GET 
+    A: 26.532ms -> B: 36.681ms (Diff: 10.15ms)

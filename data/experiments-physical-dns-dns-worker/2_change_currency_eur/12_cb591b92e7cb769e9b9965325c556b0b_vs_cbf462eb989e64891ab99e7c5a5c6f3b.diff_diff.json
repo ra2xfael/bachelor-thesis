@@ -1,0 +1,183 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "e59ec0ad3c5b0ca9",
+      "spanB": "771195da83b7bb91",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 336.0,
+      "durationB": 38.0,
+      "delta": -298.0,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "5e48c9e37a090ac8",
+      "spanB": "f8a37642dd24eda9",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.259,
+      "durationB": 27.376,
+      "delta": 26.117,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "79698335ed9666dd",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "832432286a8465c2",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "f65cef078c9f637b",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "799099d4effd820e",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "718b9aeb05aedaa4",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "2e619129235098b7",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "8049fff8091c7b3d",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "a0f0ad6475fd48b4",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "895602055c159b48",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "5c7865b8c0531200",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "bed601ad7f78dd61",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "14a8aa93ad1645b1",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "7715ebaa2aac274a",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "72bcb5aac003830b",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "eca1f43ae0a8a281",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "e793a1f636fa545d",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "8f9a9f53586c6335",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "c850411923170893",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "e60e96e8a288cd80",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "8f7ad5b7d2ee182e",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "16b494968492da81",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "1e65fd934ae11a19",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "f8de9c27cb6ba021",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "a5ff132c704ad23d",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "3e8029331364be44",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "a89764fa0fa9cfae",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "e30fe507ffddcae8",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/products"
+    },
+    {
+      "spanId": "0820a80868b16d00",
+      "service": "frontend",
+      "name": "GET /api/products"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 28,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 26,
+    "similarity_score_percent": 12.5,
+    "duration_threshold_ms": 10.0
+  }
+}

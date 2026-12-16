@@ -1,0 +1,101 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "161bb9d8321cb91b",
+      "spanB": "e2b4c809e7eaa623",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.9,
+      "durationB": 27.772,
+      "delta": 25.872,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "32a0b441bc8da586",
+      "service": "frontend-proxy",
+      "name": "router opentelemetry_collector_http egress"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "7e8a440f841778b5",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "858e38a2caeb84d9",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "8eaecacd7a342caa",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "fc98cbd22de2be7e",
+      "service": "quote",
+      "name": "calculate-quote"
+    },
+    {
+      "spanId": "ccf8d945efdc1bb5",
+      "service": "quote",
+      "name": "{closure}"
+    },
+    {
+      "spanId": "c447726ea7b3d377",
+      "service": "quote",
+      "name": "POST /getquote"
+    },
+    {
+      "spanId": "5750ee394d9435ce",
+      "service": "shipping",
+      "name": "POST"
+    },
+    {
+      "spanId": "c3f8b2114b2462f6",
+      "service": "shipping",
+      "name": "oteldemo.ShippingService/GetQuote"
+    },
+    {
+      "spanId": "29236ebf9bee24da",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "347c79e45da35f5f",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ShippingService/GetQuote"
+    },
+    {
+      "spanId": "00649d4cc6102100",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/shipping"
+    },
+    {
+      "spanId": "e03fe2524673ff9c",
+      "service": "frontend",
+      "name": "GET /api/shipping"
+    },
+    {
+      "spanId": "a1164d3068640ff2",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 2,
+    "spans_in_b": 14,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 1,
+    "extra_in_b": 13,
+    "similarity_score_percent": 12.5,
+    "duration_threshold_ms": 10.0
+  }
+}

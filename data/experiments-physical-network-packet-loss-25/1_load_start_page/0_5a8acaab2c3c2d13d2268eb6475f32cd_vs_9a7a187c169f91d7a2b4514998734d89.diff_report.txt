@@ -1,0 +1,17 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 0.0%
+========================
+Spans A: 7 | Spans B: 3
+Total Matches: 0 (Exact: 0, Soft/Fuzzy: 0)
+Missing in B: 7 | Extra in B: 3
+----------------------------------------
+
+[-] MISSING IN TRACE B
+  - frontend-proxy ingress
+  - frontend-proxy router frontend egress
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - frontend GET /api/products
+  - frontend executing api route (pages) /api/products
+  - frontend GET
+  - frontend grpc.oteldemo.ProductCatalogService/ListProducts

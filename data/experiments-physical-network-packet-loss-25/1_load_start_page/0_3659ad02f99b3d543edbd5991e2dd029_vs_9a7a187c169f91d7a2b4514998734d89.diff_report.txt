@@ -1,0 +1,13 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 0.0%
+========================
+Spans A: 3 | Spans B: 3
+Total Matches: 0 (Exact: 0, Soft/Fuzzy: 0)
+Missing in B: 3 | Extra in B: 3
+----------------------------------------
+
+[-] MISSING IN TRACE B
+  - frontend-proxy ingress
+  - frontend-proxy router frontend egress
+  - frontend GET

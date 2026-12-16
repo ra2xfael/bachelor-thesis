@@ -1,0 +1,28 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 27 | Spans B: 27
+Total Matches: 27 (Exact: 27, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - currency Currency/Convert 
+    A: 3.007ms -> B: 19.681ms (Diff: 16.67ms)
+  - frontend-proxy router frontend egress 
+    A: 17.69ms -> B: 47.241ms (Diff: 29.55ms)
+  - frontend-proxy ingress 
+    A: 18.696ms -> B: 47.455ms (Diff: 28.76ms)
+  - frontend-web HTTP GET 
+    A: 72.0ms -> B: 84.0ms (Diff: 12.00ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 4.707ms -> B: 16.732ms (Diff: 12.02ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert 
+    A: 6.179ms -> B: 25.259ms (Diff: 19.08ms)
+  - frontend GET /api/recommendations 
+    A: 16.182ms -> B: 44.053ms (Diff: 27.87ms)
+  - frontend executing api route (pages) /api/recommendations 
+    A: 15.388ms -> B: 42.498ms (Diff: 27.11ms)
+  - frontend GET 
+    A: 16.948ms -> B: 45.236ms (Diff: 28.29ms)

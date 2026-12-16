@@ -1,0 +1,15 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 22.22%
+========================
+Spans A: 6 | Spans B: 3
+Total Matches: 1 (Exact: 1, Soft/Fuzzy: 0)
+Missing in B: 5 | Extra in B: 2
+----------------------------------------
+
+[-] MISSING IN TRACE B
+  - frontend-proxy router frontend egress
+  - frontend resolve page components
+  - frontend render route (pages) /
+  - frontend GET /
+  - frontend GET

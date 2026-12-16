@@ -1,0 +1,20 @@
+kind: HTTPChaos
+apiVersion: chaos-mesh.org/v1alpha1
+metadata:
+  namespace: otel-zoo2
+  name: http.replace.request-quote
+  annotations:
+    experiment.chaos-mesh.org/pause: 'true'
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      app.kubernetes.io/component: quote
+  mode: all
+  target: Request
+  replace:
+    # {"numberOfItems"}: 3
+    body: eyJudW1iZXJPZkl0ZW1zIjogM30K
+  port: 8080
+  duration: 1h

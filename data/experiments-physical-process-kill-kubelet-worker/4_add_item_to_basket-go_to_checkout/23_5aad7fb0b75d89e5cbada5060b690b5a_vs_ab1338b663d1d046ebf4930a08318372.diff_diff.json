@@ -1,0 +1,108 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|router frontend egress|frontend-proxy:ingress/frontend-proxy:router frontend egress",
+      "spanA": "e9a329ae2aaba3a7",
+      "spanB": "fd7471b1af08b5da",
+      "service": "frontend-proxy",
+      "name": "router frontend egress",
+      "durationA": 5.555,
+      "durationB": 8.305,
+      "delta": 2.75,
+      "flagged": false
+    },
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "695ffd75db8dfbbb",
+      "spanB": "ffd1c60b73381367",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 5.767,
+      "durationB": 8.563,
+      "delta": 2.7960000000000003,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "45abd020aacc215f",
+      "service": "frontend",
+      "name": "GET"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "1b97a561256d1fd3",
+      "service": "frontend-web",
+      "name": "HTTP POST"
+    },
+    {
+      "spanId": "a4806a45f5c8473a",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "5e50cdb3b9a024f3",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "c8bf2d1893e3b210",
+      "service": "cart",
+      "name": "HMSET"
+    },
+    {
+      "spanId": "7f78b9590e116be8",
+      "service": "cart",
+      "name": "POST /oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "dd94899cc450c2b8",
+      "service": "cart",
+      "name": "HGET"
+    },
+    {
+      "spanId": "d94de3feac25aafa",
+      "service": "cart",
+      "name": "EXPIRE"
+    },
+    {
+      "spanId": "c118e68e908975b6",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/AddItem"
+    },
+    {
+      "spanId": "33aa48c4003ac946",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CartService/GetCart"
+    },
+    {
+      "spanId": "239adf2fd5df079a",
+      "service": "frontend",
+      "name": "POST /api/cart"
+    },
+    {
+      "spanId": "0cdfbbf58a9a12a7",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/cart"
+    },
+    {
+      "spanId": "8f3f81f33b0742aa",
+      "service": "frontend",
+      "name": "POST"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 3,
+    "spans_in_b": 14,
+    "total_matches": 2,
+    "exact_matches": 0,
+    "fuzzy_matches": 2,
+    "missing_in_b": 1,
+    "extra_in_b": 12,
+    "similarity_score_percent": 23.53,
+    "duration_threshold_ms": 10.0
+  }
+}

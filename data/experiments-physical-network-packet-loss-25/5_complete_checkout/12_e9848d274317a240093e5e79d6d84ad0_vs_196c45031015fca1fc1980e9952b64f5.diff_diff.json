@@ -1,0 +1,178 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "b83009205da53bac",
+      "spanB": "f64a2d41964b9df9",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 2.5,
+      "durationB": 28.131,
+      "delta": 25.631,
+      "flagged": true
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-web|HTTP GET|frontend-web:HTTP GET",
+      "spanA": "3d6839cc7b720720",
+      "spanB": "7b8a35ceebb2ecae",
+      "service": "frontend-web",
+      "name": "HTTP GET",
+      "durationA": 71.0,
+      "durationB": 153.0,
+      "delta": 82.0,
+      "flagged": true
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "e263edd1abbea780",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "881ae1df90b2a615",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "b82f4959af05837f",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "8233f9fd23bbfa58",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "4d99079596dfd776",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    },
+    {
+      "spanId": "6c01dc19fb0c448b",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "05069f03e5fbdb9c",
+      "service": "currency",
+      "name": "Currency/Convert"
+    },
+    {
+      "spanId": "8fef73c40392e5e0",
+      "service": "recommendation",
+      "name": "/oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "b3c064aca912a0b5",
+      "service": "recommendation",
+      "name": "/oteldemo.RecommendationService/ListRecommendations"
+    },
+    {
+      "spanId": "63ca3b759d37969b",
+      "service": "recommendation",
+      "name": "get_product_list"
+    },
+    {
+      "spanId": "f338ab6183e272a7",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "7f06ed5f1011298d",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/ListProducts"
+    },
+    {
+      "spanId": "cf5be16f47e61428",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "962a5815c71fc2cd",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "e06eadabc72fa3ec",
+      "service": "product-catalog",
+      "name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "3c3d8811c2575552",
+      "service": "frontend",
+      "name": "grpc.oteldemo.RecommendationService/ListRecommendations"
+    },
+    {
+      "spanId": "2c5ff53dba795ea1",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "fe8bce0157137cd7",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "57009ffda4893d49",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "7412cd0fc6c38c2c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.ProductCatalogService/GetProduct"
+    },
+    {
+      "spanId": "d2e11c89fe45ef2d",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "aa9b8f0cc296112c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "64e9dc19b8514c3c",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "db17660f322d94a2",
+      "service": "frontend",
+      "name": "grpc.oteldemo.CurrencyService/Convert"
+    },
+    {
+      "spanId": "b95bfd562a0e0513",
+      "service": "frontend",
+      "name": "GET /api/recommendations"
+    },
+    {
+      "spanId": "08aff8211ae92f0d",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "63a2ede15708443d",
+      "service": "frontend",
+      "name": "executing api route (pages) /api/recommendations"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 27,
+    "total_matches": 2,
+    "exact_matches": 2,
+    "fuzzy_matches": 0,
+    "missing_in_b": 2,
+    "extra_in_b": 25,
+    "similarity_score_percent": 12.9,
+    "duration_threshold_ms": 10.0
+  }
+}

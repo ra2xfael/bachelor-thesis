@@ -1,0 +1,12 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 96.43%
+========================
+Spans A: 27 | Spans B: 29
+Total Matches: 27 (Exact: 27, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 2
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-web HTTP GET 
+    A: 66.0ms -> B: 37.0ms (Diff: -29.00ms)

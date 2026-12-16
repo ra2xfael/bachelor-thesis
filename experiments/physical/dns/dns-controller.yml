@@ -1,0 +1,13 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PhysicalMachineChaos
+metadata:
+  name: dns-controller
+  namespace: otel-zoo2
+spec:
+  action: network-dns
+  address: ["https://192.168.226.11:31768"]
+  mode: all
+  network-dns:
+    dns-domain-name: "*.*"
+    dns-ip: "10.0.0.1"
+  duration: "30m"

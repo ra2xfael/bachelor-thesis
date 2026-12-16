@@ -1,0 +1,23 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 21.05%
+========================
+Spans A: 9 | Spans B: 29
+Total Matches: 4 (Exact: 4, Soft/Fuzzy: 0)
+Missing in B: 5 | Extra in B: 25
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress 
+    A: 6.7ms -> B: 29.442ms (Diff: 22.74ms)
+  - frontend-proxy ingress 
+    A: 6.921ms -> B: 29.636ms (Diff: 22.71ms)
+  - frontend GET 
+    A: 5.503ms -> B: 27.057ms (Diff: 21.55ms)
+
+[-] MISSING IN TRACE B
+  - ad getAdsByCategory
+  - ad oteldemo.AdService/GetAds
+  - frontend grpc.oteldemo.AdService/GetAds
+  - frontend GET /api/data
+  - frontend executing api route (pages) /api/data

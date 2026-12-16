@@ -1,0 +1,15 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 40.0%
+========================
+Spans A: 8 | Spans B: 7
+Total Matches: 3 (Exact: 3, Soft/Fuzzy: 0)
+Missing in B: 5 | Extra in B: 4
+----------------------------------------
+
+[-] MISSING IN TRACE B
+  - cart POST /oteldemo.CartService/GetCart
+  - frontend executing api route (pages) /api/cart
+  - frontend GET /api/cart
+  - frontend grpc.oteldemo.CartService/GetCart
+  - cart HGET

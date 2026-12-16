@@ -1,0 +1,17 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: network.duplicate-to.frontend-50p
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "frontend"
+  mode: all
+  action: duplicate
+  duration: "1h"
+  duplicate:
+    duplicate: "50"
+  direction: to

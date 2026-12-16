@@ -1,0 +1,71 @@
+{
+  "matches": [
+    {
+      "match_type": "fuzzy",
+      "signature": "frontend-proxy|ingress|frontend-web:HTTP GET/frontend-proxy:ingress",
+      "spanA": "822acde20927e682",
+      "spanB": "7ac62c4fd1e33add",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.9,
+      "durationB": 8.885,
+      "delta": 6.984999999999999,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [
+    {
+      "spanId": "8f024fe6bfbd595a",
+      "service": "frontend-proxy",
+      "name": "router image-provider egress"
+    },
+    {
+      "spanId": "ca07991060de3c73",
+      "service": "frontend-web",
+      "name": "HTTP GET"
+    },
+    {
+      "spanId": "1505ac640d973f5e",
+      "service": "image-provider",
+      "name": "image-provider"
+    }
+  ],
+  "extra_in_b": [
+    {
+      "spanId": "3f44fb28f6255d12",
+      "service": "frontend",
+      "name": "render route (pages) /"
+    },
+    {
+      "spanId": "eb73a027400e7d61",
+      "service": "frontend",
+      "name": "resolve page components"
+    },
+    {
+      "spanId": "e376bf3e1bbc5590",
+      "service": "frontend",
+      "name": "GET /"
+    },
+    {
+      "spanId": "4ccc4d7030d28bb7",
+      "service": "frontend",
+      "name": "GET"
+    },
+    {
+      "spanId": "f06af8eddb13e79f",
+      "service": "frontend-proxy",
+      "name": "router frontend egress"
+    }
+  ],
+  "summary": {
+    "spans_in_a": 4,
+    "spans_in_b": 6,
+    "total_matches": 1,
+    "exact_matches": 0,
+    "fuzzy_matches": 1,
+    "missing_in_b": 3,
+    "extra_in_b": 5,
+    "similarity_score_percent": 20.0,
+    "duration_threshold_ms": 10.0
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "matches": [
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|router flagservice egress|frontend-proxy:ingress/frontend-proxy:router flagservice egress",
+      "spanA": "26a5930e3284f5c7",
+      "spanB": "abe728cad480a5f7",
+      "service": "frontend-proxy",
+      "name": "router flagservice egress",
+      "durationA": 1.682,
+      "durationB": 3.165,
+      "delta": 1.483,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "frontend-proxy|ingress|frontend-proxy:ingress",
+      "spanA": "f73c008b0b677021",
+      "spanB": "bb6b0d961fc1f6a5",
+      "service": "frontend-proxy",
+      "name": "ingress",
+      "durationA": 1.919,
+      "durationB": 3.462,
+      "delta": 1.5430000000000001,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "flagd|resolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll/flagd:resolveAll/flagd:resolveAll",
+      "spanA": "12fccd0b39d669b7",
+      "spanB": "b7ac3d4fb89115ee",
+      "service": "flagd",
+      "name": "resolveAll",
+      "durationA": 0.034,
+      "durationB": 0.026,
+      "delta": -0.008000000000000004,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "flagd|resolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll/flagd:resolveAll",
+      "spanA": "b05689a311d2da84",
+      "spanB": "318d27bcec273469",
+      "service": "flagd",
+      "name": "resolveAll",
+      "durationA": 0.14,
+      "durationB": 0.12,
+      "delta": -0.020000000000000018,
+      "flagged": false
+    },
+    {
+      "match_type": "exact",
+      "signature": "flagd|flagd.evaluation.v1.Service/ResolveAll|frontend-proxy:ingress/frontend-proxy:router flagservice egress/flagd:flagd.evaluation.v1.Service/ResolveAll",
+      "spanA": "f82e8183aeea32ba",
+      "spanB": "67a404f361b677f2",
+      "service": "flagd",
+      "name": "flagd.evaluation.v1.Service/ResolveAll",
+      "durationA": 0.185,
+      "durationB": 0.159,
+      "delta": -0.025999999999999995,
+      "flagged": false
+    }
+  ],
+  "missing_in_b": [],
+  "extra_in_b": [],
+  "summary": {
+    "spans_in_a": 5,
+    "spans_in_b": 5,
+    "total_matches": 5,
+    "exact_matches": 5,
+    "fuzzy_matches": 0,
+    "missing_in_b": 0,
+    "extra_in_b": 0,
+    "similarity_score_percent": 100.0,
+    "duration_threshold_ms": 10.0
+  }
+}

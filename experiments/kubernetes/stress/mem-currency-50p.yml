@@ -1,0 +1,17 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: StressChaos
+metadata:
+  name: stress.memory-currency-50p
+  namespace: otel-zoo2
+spec:
+  selector:
+    namespaces:
+      - otel-zoo2
+    labelSelectors:
+      "app.kubernetes.io/component": "currency"
+  mode: all
+  duration: "1h"
+  stressors:
+    memory:
+      workers: 1
+      size: "50%"

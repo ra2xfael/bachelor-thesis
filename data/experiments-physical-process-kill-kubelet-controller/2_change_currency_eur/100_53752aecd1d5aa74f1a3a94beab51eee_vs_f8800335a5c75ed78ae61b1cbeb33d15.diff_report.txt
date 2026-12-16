@@ -1,0 +1,14 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 100.0%
+========================
+Spans A: 2 | Spans B: 2
+Total Matches: 2 (Exact: 2, Soft/Fuzzy: 0)
+Missing in B: 0 | Extra in B: 0
+----------------------------------------
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router opentelemetry_collector_http egress 
+    A: 26.236ms -> B: 5.574ms (Diff: -20.66ms)
+  - frontend-proxy ingress 
+    A: 26.466ms -> B: 5.809ms (Diff: -20.66ms)

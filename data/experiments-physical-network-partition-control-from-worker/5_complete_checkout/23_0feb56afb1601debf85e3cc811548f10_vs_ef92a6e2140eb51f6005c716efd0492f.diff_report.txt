@@ -1,0 +1,46 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 23.68%
+========================
+Spans A: 27 | Spans B: 49
+Total Matches: 9 (Exact: 0, Soft/Fuzzy: 9)
+Missing in B: 18 | Extra in B: 40
+----------------------------------------
+
+[!] SOFT MATCHES (9)
+(Spans found but with different structure/parents)
+  - currency Currency/Convert (Delta: -1.76ms)
+  - currency Currency/Convert (Delta: -0.09ms)
+  - frontend-proxy router frontend egress (Delta: 24.63ms)
+  - currency Currency/Convert (Delta: -0.65ms)
+  - frontend-proxy ingress (Delta: 24.07ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 1.07ms)
+  - product-catalog oteldemo.ProductCatalogService/GetProduct (Delta: 1.24ms)
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct (Delta: 0.35ms)
+  - frontend grpc.oteldemo.CurrencyService/Convert (Delta: -0.68ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 17.69ms -> B: 42.319ms (Diff: 24.63ms)
+  - frontend-proxy ingress (Soft)
+    A: 18.696ms -> B: 42.761ms (Diff: 24.07ms)
+
+[-] MISSING IN TRACE B
+  - currency Currency/Convert
+  - frontend-web HTTP GET
+  - product-catalog oteldemo.ProductCatalogService/ListProducts
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - product-catalog oteldemo.ProductCatalogService/GetProduct
+  - recommendation get_product_list
+  - recommendation /oteldemo.ProductCatalogService/ListProducts
+  - recommendation /oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.RecommendationService/ListRecommendations
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.CurrencyService/Convert
+  - frontend grpc.oteldemo.ProductCatalogService/GetProduct
+  - frontend GET /api/recommendations
+  - frontend executing api route (pages) /api/recommendations
+  - frontend GET

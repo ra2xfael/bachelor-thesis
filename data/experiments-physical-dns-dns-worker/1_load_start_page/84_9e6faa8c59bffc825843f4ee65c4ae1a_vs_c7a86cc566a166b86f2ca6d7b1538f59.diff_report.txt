@@ -1,0 +1,32 @@
+TRACE CORRELATION REPORT
+========================
+Trace Similarity Score: 84.21%
+========================
+Spans A: 8 | Spans B: 11
+Total Matches: 8 (Exact: 1, Soft/Fuzzy: 7)
+Missing in B: 0 | Extra in B: 3
+----------------------------------------
+
+[!] SOFT MATCHES (7)
+(Spans found but with different structure/parents)
+  - frontend-proxy router frontend egress (Delta: 16.96ms)
+  - frontend-proxy ingress (Delta: 17.11ms)
+  - cart POST /oteldemo.CartService/GetCart (Delta: 7.14ms)
+  - frontend executing api route (pages) /api/cart (Delta: 16.29ms)
+  - frontend GET /api/cart (Delta: 16.32ms)
+  - frontend GET (Delta: 16.35ms)
+  - frontend grpc.oteldemo.CartService/GetCart (Delta: 16.13ms)
+
+[!] DURATION ALERTS (>10.0ms change)
+  - frontend-proxy router frontend egress (Soft)
+    A: 11.833ms -> B: 28.795ms (Diff: 16.96ms)
+  - frontend-proxy ingress (Soft)
+    A: 12.016ms -> B: 29.128ms (Diff: 17.11ms)
+  - frontend executing api route (pages) /api/cart (Soft)
+    A: 7.674ms -> B: 23.959ms (Diff: 16.29ms)
+  - frontend GET /api/cart (Soft)
+    A: 8.699ms -> B: 25.023ms (Diff: 16.32ms)
+  - frontend GET (Soft)
+    A: 9.099ms -> B: 25.449ms (Diff: 16.35ms)
+  - frontend grpc.oteldemo.CartService/GetCart (Soft)
+    A: 7.177ms -> B: 23.306ms (Diff: 16.13ms)

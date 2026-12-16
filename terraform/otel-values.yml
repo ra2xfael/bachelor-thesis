@@ -1,0 +1,51 @@
+default:
+  envOverrides:
+    - name: KAFKA_HEAP_OPTS
+      value: "-Xmx1G -Xms1G"
+
+components:
+  kafka:
+    envOverrides:
+      - name: KAFKA_HEAP_OPTS
+        value: "-Xmx1G -Xms1G"
+    resources:
+      limits:
+        memory: 2G
+
+  fraud-detection:
+    resources:
+      limits:
+        memory: 500Mi
+
+  frontend:
+    envOverrides:
+      - name: PUBLIC_OTEL_EXPORTER_OTLP_TRACES_ENDPOINT
+        value: http://localhost:8080/otlp-http/v1/traces
+
+prometheus:
+  server:
+    resources:
+      limits:
+        memory: 1G
+
+grafana:
+  server:
+    resources:
+      limits:
+        memory: 600Mi
+
+#opensearch:
+#  resources:
+#    limits:
+#      memory: 2Gi
+#  envOverrides:
+#    # 1. Fix the Java Heap and Logging
+#    # We increase RAM to 1G (-Xms1g -Xmx1g) to reduce GC frequency.
+#    # We removed "gc+age=trace" and "safepoint" from the logging config to stop the disk spam.
+#    - name: OPENSEARCH_JAVA_OPTS
+#      value: "-Xms1g -Xmx1g -Dopensearch.networkaddress.cache.ttl=60 -Dopensearch.networkaddress.cache.negative.ttl=10 -XX:+AlwaysPreTouch -Xss1m -Djava.awt.headless=true -Dfile.encoding=UTF-8 -Djna.nosys=true -XX:-OmitStackTraceInFastThrow -XX:+ShowCodeDetailsInExceptionMessages -Dio.netty.noUnsafe=true -Dio.netty.noKeySetOptimization=true -Dio.netty.recycler.maxCapacityPerThread=0 -Dio.netty.allocator.numDirectArenas=0 -Dlog4j.shutdownHookEnabled=false -Dlog4j2.disable.jmx=true -Djava.locale.providers=SPI,COMPAT -Xlog:gc*:file=logs/gc.log:utctime,pid,tags:filecount=32,filesize=64m"
+#
+#    # 2. Disable the Performance Analyzer Plugin
+#    # This stops the second process (PID 8163) from constantly writing metrics to disk.
+#    - name: DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI
+#      value: "true"
