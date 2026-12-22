@@ -1,0 +1,23 @@
+{
+  "tdm_reservation": true,
+  "reservation_statement": "All rights reserved. Use of any part of this repository to train, fine-tune, evaluate, distill, or otherwise develop machine-learning or statistical models, including large language models (LLMs), is NOT permitted.",
+  "scope": "entire repository (code in scripts/, terraform/, experiments/; thesis text thesis.pdf and README.md; datasets in data/)",
+  "prohibited_uses": [
+    "training machine-learning models",
+    "fine-tuning machine-learning models",
+    "distillation of machine-learning models",
+    "building datasets for machine-learning training from this content",
+    "evaluating or benchmarking models on this content in a way that improves the model"
+  ],
+  "legal_basis": [
+    "EU DSM Directive 2019/790, Art. 4(3) — text-and-data-mining opt-out expressed in machine-readable form",
+    "EU AI Act 2024/1689, Art. 53(3)(c) — GPAI model providers must respect machine-readable TDM opt-outs"
+  ],
+  "licenses": {
+    "code": "LICENSE (Modified MIT with LLM-training restriction)",
+    "thesis_and_data": "LICENSE-THESIS-DATA.txt (CC BY 4.0 with LLM-training addendum)"
+  },
+  "licensor": "Raffael Huwe",
+  "contact": "https://github.com/ra2xfael",
+  "year": 2026
+}

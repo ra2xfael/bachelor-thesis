@@ -1,6 +1,12 @@
-MIT License
+Modified MIT License — with LLM/ML-training restriction
+=======================================================
 
 Copyright (c) 2026 Raffael Huwe
+
+IMPORTANT: This is the MIT License with one additional restriction (see
+"Additional restriction" below). Because of that restriction it is NOT the
+standard MIT License and is not OSI-approved. It applies to all code and
+infrastructure files in this repository (scripts/, terraform/, experiments/).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -9,8 +15,20 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Additional restriction — no training of machine-learning models:
+Notwithstanding any permission granted above, You may NOT use the Software, in
+whole or in part, to train, fine-tune, evaluate, distill, or otherwise develop
+machine-learning or statistical models, including large language models
+(LLMs), and You may not permit or enable others to do so. This restriction
+also covers the non-code content of this repository (thesis text and data,
+licensed separately in LICENSE-THESIS-DATA.txt) and any model outputs derived
+from it. The machine-readable form of this reservation is ai-optout.json
+(cf. EU DSM Directive 2019/790 Art. 4(3) and EU AI Act 2024/1689
+Art. 53(3)(c)).
+
+The above copyright notice and this permission notice (including the
+additional restriction) shall be included in all copies or substantial
+portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
