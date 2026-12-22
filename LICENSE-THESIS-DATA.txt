@@ -1,3 +1,25 @@
+ADDENDUM — AI/ML TRAINING RESTRICTION (READ FIRST)
+==================================================
+
+This file contains the full text of the Creative Commons Attribution 4.0
+International Public License (CC BY 4.0) below, modified by the following
+additional restriction, which takes precedence over the CC BY 4.0 text:
+
+  Use of the Licensed Material — thesis.pdf, data/, README.md and any other
+  non-code content of this repository — to train, fine-tune, evaluate,
+  distill, or otherwise develop machine-learning or statistical models,
+  including large language models (LLMs), is NOT permitted, and You may not
+  permit or enable others to do so.
+
+Because of this addendum, the license is NOT the standard CC BY 4.0 and is not
+a standard Creative Commons license. Apart from this addendum, the material is
+offered under CC BY 4.0 (attribution required) as follows.
+
+The machine-readable form of this reservation is ai-optout.json (cf. EU DSM
+Directive 2019/790 Art. 4(3) and EU AI Act 2024/1689 Art. 53(3)(c)).
+
+---------------------------------------------------------------------------
+
 Creative Commons Attribution 4.0 International Public License
 
 By exercising the Licensed Rights (defined below), You accept and agree to be

@@ -38,11 +38,15 @@ clock skews frequently remain unobservable without explicit semantic instrumenta
 
 ## License
 
-This repository mixes two kinds of content, so it uses two licenses:
+**Training or fine-tuning LLMs or other ML models on any part of this repository — the code, the thesis text, or the data — is not permitted.**
 
-- **Code and infrastructure** (`scripts`, `terraform`, `experiments`): [MIT License](LICENSE)
-- **Thesis and data** (`thesis.pdf`, `data`, `README.md`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt) —
-  free to share and adapt with attribution
+Standard MIT / CC BY 4.0 cannot prohibit specific use cases and still remain those licenses, so the restriction is added as an explicit addendum on top of the standard texts (which makes them custom, non-standard licenses):
+
+- **Code and infrastructure** (`scripts`, `terraform`, `experiments`): [Modified MIT License](LICENSE) — MIT plus a no-AI-training clause
+- **Thesis and data** (`thesis.pdf`, `data`, `README.md`): [CC BY 4.0 with addendum](LICENSE-THESIS-DATA.txt) — attribution still required, AI/ML training excluded
+- [`ai-optout.json`](ai-optout.json) — machine-readable reservation of text-and-data-mining rights (EU DSM Directive 2019/790 Art. 4(3); EU AI Act 2024/1689 Art. 53(3)(c))
+
+Consequences to be aware of: because of the addenda these are no longer the standard MIT / CC BY 4.0 licenses (not OSI-approved, not a standard CC license, no GitHub license badge), and the enforceability of training restrictions varies by jurisdiction — machine-readable TDM opt-outs are recognized in the EU, while in the US training on copyrighted text may be argued as fair use. Nothing here is legal advice.
 
 ## Citation
 

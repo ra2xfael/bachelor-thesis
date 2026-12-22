@@ -10,7 +10,7 @@ institution:
   name: "Technische Universitaet Berlin"
 department: "Distributed and Operating Systems (DOS)"
 year: 2026
-license: CC-BY-4.0
+license: LicenseRef-CC-BY-4.0-NoAITraining
 keywords:
   - distributed tracing
   - microservices
